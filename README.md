@@ -1,5 +1,6 @@
-# 👋 Welcome to My GitHub Profile!
+# Portfolio site — Haikal Fitri
 
-I'm **Muhammad Haikal Fitri**, an **Engineer in Digital Infrastructure Support** — managing virtualization, networks, M365, security, and IT operations, backed by a degree in intelligent systems engineering and a data-driven approach to keeping the business running reliably.
+Source for <https://haikalfitri.github.io/Portfolio/>: plain HTML, CSS and JavaScript on GitHub Pages.
 
-🌐 **Portfolio**: [Click here](https://haikalfitri.github.io/Portfolio/)
+- `index.html`, `CSS/style.css`, `javascript/script.js`: the site
+- `generate_resume.py`, `generate_resume_docx.py`: build `assets/Haikal-Fitri-Resume.pdf` and `.docx` (needs `reportlab` and `python-docx`)
