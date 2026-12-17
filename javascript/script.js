@@ -5,17 +5,20 @@
 
   const cases = Array.from(document.querySelectorAll("details.case"));
   const toggleAll = document.getElementById("toggle-all");
+  const toggleLabel = toggleAll ? toggleAll.querySelector(".toggle-label") : null;
 
-  /* ---- Open all / Close all ---- */
+  /* ---- Open all / Close all ----
+     Like GOV.UK's "Show all sections": the visible label flips and aria-expanded follows.
+     A visually hidden " case studies" suffix completes the button's name. */
   const allOpen = () => cases.length > 0 && cases.every((item) => item.open);
 
   const syncToggle = () => {
     const open = allOpen();
-    toggleAll.textContent = open ? "Close all" : "Open all";
+    toggleLabel.textContent = open ? "Close all" : "Open all";
     toggleAll.setAttribute("aria-expanded", String(open));
   };
 
-  if (toggleAll && cases.length) {
+  if (toggleAll && toggleLabel && cases.length) {
     toggleAll.hidden = false;
     toggleAll.setAttribute("aria-controls", cases.map((item) => item.id).join(" "));
     toggleAll.addEventListener("click", () => {
@@ -73,16 +76,17 @@
     let clearTimer = 0;
     copyButton.hidden = false;
     copyButton.addEventListener("click", async () => {
+      window.clearTimeout(clearTimer);
       try {
         await navigator.clipboard.writeText(copyButton.dataset.copy);
         copyStatus.textContent = "Address copied";
+        clearTimer = window.setTimeout(() => {
+          copyStatus.textContent = "";
+        }, 4000);
       } catch (error) {
+        /* The recovery step stays until the next click. */
         copyStatus.textContent = "Couldn't copy. Select the address and copy it instead.";
       }
-      window.clearTimeout(clearTimer);
-      clearTimer = window.setTimeout(() => {
-        copyStatus.textContent = "";
-      }, 4000);
     });
   }
 })();

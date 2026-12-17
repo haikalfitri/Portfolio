@@ -50,48 +50,60 @@
 
             <div class="profile-body">
                 <h1 id="name">Haikal Fitri</h1>
-                <p class="role">Engineer, Digital Infrastructure Support at Cypark</p>
-                <p class="meta">Kajang, Selangor, Malaysia · Open to infrastructure, systems and security roles</p>
+                <p class="role">Engineer, Digital Infrastructure Support at Cypark, a <span class="nowrap">renewable-energy</span> company</p>
+                <p class="meta">Kajang, near Kuala Lumpur, Malaysia · Open to infrastructure, systems and security roles</p>
+                <p class="print-contact">haikalfitri.hassim@gmail.com · +60 111 449 1024 · linkedin.com/in/muhdhaikalfitri · github.com/haikalfitri · haikalfitri.github.io/Portfolio</p>
 
-                <p class="lead">I look after IT infrastructure end to end for about 150 users across a head office and eight sites: networks, Proxmox virtualisation, Microsoft 365 and endpoint security.</p>
-                <p class="bio">I work to ISO/IEC 27001 and CIS Benchmarks, and I write PowerShell and Python tooling so onboarding, audits and monitoring take less manual work. Before this I spent a year as an analyst at PETRONAS, Malaysia's national oil and gas company.</p>
+                <p class="lead">I look after IT infrastructure end to end for about 150 users across an HQ and eight sites: networks, Proxmox virtualisation, Microsoft 365 and endpoint security.</p>
 
                 <div class="actions">
-                    <a class="button" href="assets/Haikal-Fitri-Resume.pdf">
-                        <svg class="button-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>
+                    <a class="button" href="assets/Haikal-Fitri-Resume.pdf" download>
+                        <svg class="button-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg>
                         Download résumé
                     </a>
                     <a class="button button-secondary" href="mailto:haikalfitri.hassim@gmail.com?subject=Hello%20Haikal%20%E2%80%94%20from%20your%20portfolio">Email me</a>
                 </div>
 
                 <ul class="profile-links">
-                    <li><a href="assets/Haikal-Fitri-Resume.docx">Résumé in Word</a></li>
+                    <li><a href="assets/Haikal-Fitri-Resume.docx" download>Résumé in Word</a></li>
                     <li><a href="https://www.linkedin.com/in/muhdhaikalfitri/">LinkedIn</a></li>
                     <li><a href="https://github.com/haikalfitri">GitHub</a></li>
                     <li><a href="https://wa.me/601114491024">WhatsApp</a></li>
+                    <li><a href="tel:+601114491024">+60 111 449 1024</a></li>
                 </ul>
+
+                <p class="bio">I help keep the sites' control-system (SCADA) networks separate from corporate IT. I work to ISO/IEC 27001 and CIS Benchmarks and automate onboarding, audits and monitoring with PowerShell and Python. Before this I spent a year as an analyst at PETRONAS, Malaysia's national oil and gas company.</p>
             </div>
+
+            <nav class="contents" aria-labelledby="contents-title">
+                <h2 class="contents-title" id="contents-title">Contents</h2>
+                <ul class="contents-list">
+                    <li><a href="#work">Selected work</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#credentials">Education and certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </section>
 
         <!-- Selected work -->
         <section id="work" class="section" aria-labelledby="work-title">
             <div class="section-head">
                 <h2 id="work-title">Selected work</h2>
-                <button class="text-button" id="toggle-all" type="button" aria-expanded="false" hidden>Open all</button>
+                <button class="text-button" id="toggle-all" type="button" hidden><span class="toggle-label">Open all</span><span class="visually-hidden"> case studies</span></button>
             </div>
-            <p class="section-intro">Twelve pieces of work from my current role, across infrastructure, security and automation. The case studies are sanitised: no hostnames, IP ranges, contractor names or figures that aren't mine to share.</p>
+            <p class="section-intro">Twelve case studies from my current role. They are sanitised: no hostnames, IP ranges, contractor names or figures that aren't mine to share.</p>
 
-            <!-- Group: Infrastructure & networks -->
+            <!-- Group: Infrastructure and networks -->
             <div class="group row">
-                <h3 class="group-title">Infrastructure &amp; networks</h3>
+                <h3 class="group-title">Infrastructure and networks</h3>
                 <div class="cases">
 
                     <details class="case" id="network-segmentation">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Multi-site Network &amp; IT/OT Segmentation</span>
-                                <span class="case-sum">Switching, VLANs and firewall rules across HQ and remote sites, with control-system networks kept separate from corporate IT.</span>
-                            </span>
+                            <h4 class="case-title">Multi-site Network &amp; IT/OT Segmentation</h4>
+                            <span class="case-sum">Switching, VLANs and firewall rules across HQ and remote sites, with control-system networks kept separate from corporate IT.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -108,10 +120,8 @@
 
                     <details class="case" id="proxmox-backup">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Proxmox Virtualisation &amp; Backup Management</span>
-                                <span class="case-sum">Proxmox VE nodes running Active Directory and business workloads, with scheduled backups, snapshots and replication.</span>
-                            </span>
+                            <h4 class="case-title">Proxmox Virtualisation &amp; Backup Management</h4>
+                            <span class="case-sum">Proxmox VE nodes running Active Directory and business workloads, with scheduled backups, snapshots and replication.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -128,10 +138,8 @@
 
                     <details class="case" id="remote-access">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Company-Wide Remote Access Deployment</span>
-                                <span class="case-sum">Splashtop rolled out to around 70 endpoints, so routine support no longer needs a site visit.</span>
-                            </span>
+                            <h4 class="case-title">Company-Wide Remote Access Deployment</h4>
+                            <span class="case-sum">Splashtop rolled out to around 70 endpoints, so routine support no longer needs a site visit.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -149,17 +157,15 @@
                 </div>
             </div>
 
-            <!-- Group: Security & compliance -->
+            <!-- Group: Security and compliance -->
             <div class="group row">
-                <h3 class="group-title">Security &amp; compliance</h3>
+                <h3 class="group-title">Security and compliance</h3>
                 <div class="cases">
 
                     <details class="case" id="hardening-audit">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Windows 11 Hardening Audit</span>
-                                <span class="case-sum">A 137-control PowerShell audit that checks a workstation against CIS Benchmarks and ISO/IEC 27001:2022.</span>
-                            </span>
+                            <h4 class="case-title">Windows 11 Hardening Audit</h4>
+                            <span class="case-sum">A 137-control PowerShell audit that checks a workstation against CIS Benchmarks and ISO/IEC 27001:2022.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -177,10 +183,8 @@
 
                     <details class="case" id="intune-defender">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Endpoint Compliance with Intune &amp; Defender</span>
-                                <span class="case-sum">USB storage allow-listing, a screen-lock policy pilot and a rollout test with about 30 users on managed Windows devices.</span>
-                            </span>
+                            <h4 class="case-title">Endpoint Compliance with Intune &amp; Defender</h4>
+                            <span class="case-sum">USB storage allow-listing, a screen-lock policy pilot and a rollout test with about 30 users on managed Windows devices.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -198,10 +202,8 @@
 
                     <details class="case" id="incident-response">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Security Incident Response &amp; Staff Awareness</span>
-                                <span class="case-sum">Handled a social-engineering malware attempt and a scareware incident, then turned both into staff awareness.</span>
-                            </span>
+                            <h4 class="case-title">Security Incident Response &amp; Staff Awareness</h4>
+                            <span class="case-sum">Handled a social-engineering malware attempt and a scareware incident, then turned both into staff awareness.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -219,17 +221,15 @@
                 </div>
             </div>
 
-            <!-- Group: Microsoft 365 & automation -->
+            <!-- Group: Microsoft 365 and automation -->
             <div class="group row">
-                <h3 class="group-title">Microsoft 365 &amp; automation</h3>
+                <h3 class="group-title">Microsoft 365 and automation</h3>
                 <div class="cases">
 
                     <details class="case" id="powershell-automation">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">PowerShell Automation Suite for IT Operations</span>
-                                <span class="case-sum">Onboarding, server cleanup and disk monitoring in one PowerShell suite, with rollback built in.</span>
-                            </span>
+                            <h4 class="case-title">PowerShell Automation Suite for IT Operations</h4>
+                            <span class="case-sum">Onboarding, server cleanup and disk monitoring in one PowerShell suite, with rollback built in.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -246,10 +246,8 @@
 
                     <details class="case" id="m365-sharepoint">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Microsoft 365 &amp; SharePoint Administration</span>
-                                <span class="case-sum">Identity, licensing and least-privilege access for the whole organisation, with the repetitive parts scripted.</span>
-                            </span>
+                            <h4 class="case-title">Microsoft 365 &amp; SharePoint Administration</h4>
+                            <span class="case-sum">Identity, licensing and least-privilege access for the whole organisation, with the repetitive parts scripted.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -267,10 +265,8 @@
 
                     <details class="case" id="it-help-center">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">IT Help Center on SharePoint</span>
-                                <span class="case-sum">One self-service hub for guides, FAQs, IT requests and announcements, open to all employees.</span>
-                            </span>
+                            <h4 class="case-title">IT Help Center on SharePoint</h4>
+                            <span class="case-sum">One self-service hub for guides, FAQs, IT requests and announcements, open to all employees.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -286,10 +282,8 @@
 
                     <details class="case" id="device-lifecycle">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Endpoint &amp; Device Lifecycle</span>
-                                <span class="case-sum">Provisioning, onboarding and asset tracking for the device fleet, plus a portable diagnostic tool I built for first-pass troubleshooting.</span>
-                            </span>
+                            <h4 class="case-title">Endpoint &amp; Device Lifecycle</h4>
+                            <span class="case-sum">Provisioning, onboarding and asset tracking for the device fleet, plus a portable diagnostic tool I built for first-pass troubleshooting.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -307,11 +301,8 @@
 
                     <details class="case" id="forms-ticketing">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">Paper-to-Digital Forms &amp; Ticketing Platform</span>
-                                <span class="case-sum">About 20 paper forms moved into a web system on AWS with Microsoft 365 sign-in, email approvals and a ticket system. Now in demo.</span>
-                                <span class="case-flag">Public rebuild you can try</span>
-                            </span>
+                            <h4 class="case-title">Paper-to-Digital Forms &amp; Ticketing Platform</h4>
+                            <span class="case-sum">About 20 paper forms moved into a web system on AWS with Microsoft 365 sign-in, email approvals and a ticket system. Now in demo.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -325,13 +316,12 @@
                             </dl>
                         </div>
                     </details>
+                    <p class="case-try">Public rebuild with fictional data: <a href="https://it-hub-ms.netlify.app/?tour=start">try the IT Hub demo</a> or <a href="https://github.com/haikalfitri/it-hub">read the source on GitHub</a>.</p>
 
                     <details class="case" id="ai-it-operations">
                         <summary>
-                            <span class="case-head">
-                                <span class="case-title">AI-Assisted IT Operations</span>
-                                <span class="case-sum">Reusable AI skills that turn short notes into finished IT documents in the company's own templates.</span>
-                            </span>
+                            <h4 class="case-title">AI-Assisted IT Operations</h4>
+                            <span class="case-sum">Reusable AI skills that turn short notes into finished IT documents in the company's own templates.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -351,11 +341,11 @@
             <!-- Earlier work: analytics background -->
             <div class="group row earlier">
                 <h3 class="group-title">Earlier work <span class="group-note">Analytics, before infrastructure</span></h3>
-                <div>
-                    <p>Before infrastructure I worked in analytics at PETRONAS Carigali (see <a href="#experience">Experience</a>). Two earlier data projects, each with a report and code:</p>
+                <div class="earlier-body">
+                    <p>Two earlier data projects, each with a report and code. My analyst year at PETRONAS Carigali is under <a href="#experience">Experience</a>.</p>
                     <ul class="earlier-list">
-                        <li><span class="earlier-name">Covid-19 Data Insights</span> <span class="earlier-links"><a href="assets/Covid-19 Insights.pdf">Report (PDF)</a> <a href="https://github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations" data-print="github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations">Code on GitHub</a></span></li>
-                        <li><span class="earlier-name">Twitter Sentiment Analysis of ODL</span> <span class="earlier-links"><a href="assets/Sentiment Analysis - ODL.pdf">Report (PDF)</a> <a href="https://github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL" data-print="github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL">Code on GitHub</a></span></li>
+                        <li><span class="earlier-name">Covid-19 Data Insights</span> <span class="earlier-links"><a href="assets/Covid-19 Insights.pdf" data-print="haikalfitri.github.io/Portfolio/assets/Covid-19%20Insights.pdf">Report (PDF)<span class="visually-hidden"> for Covid-19 Data Insights</span></a> <a href="https://github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations" data-print="github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations">Code on GitHub<span class="visually-hidden"> for Covid-19 Data Insights</span></a></span></li>
+                        <li><span class="earlier-name">Twitter Sentiment Analysis of Open Distance Learning (ODL)</span> <span class="earlier-links"><a href="assets/Sentiment Analysis - ODL.pdf" data-print="haikalfitri.github.io/Portfolio/assets/Sentiment%20Analysis%20-%20ODL.pdf">Report (PDF)<span class="visually-hidden"> for Twitter Sentiment Analysis of Open Distance Learning</span></a> <a href="https://github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL" data-print="github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL">Code on GitHub<span class="visually-hidden"> for Twitter Sentiment Analysis of Open Distance Learning</span></a></span></li>
                     </ul>
                 </div>
             </div>
@@ -364,11 +354,9 @@
         <!-- Experience -->
         <section id="experience" class="section" aria-labelledby="experience-title">
             <h2 id="experience-title">Experience</h2>
-            <p class="section-intro">My path: analytics at PETRONAS, then IT infrastructure from 2025. Today I work in infrastructure with a focus on security and automation.</p>
 
             <div class="entries">
                 <article class="entry row">
-                    <p class="row-label">2025 – Present</p>
                     <div>
                         <h3>Engineer, Digital Infrastructure Support</h3>
                         <p class="org">Cypark Sdn Bhd · Renewable energy, Malaysia</p>
@@ -379,12 +367,12 @@
                             <li>Building a web platform on AWS that replaces about 20 paper forms and adds a ticket system, with Microsoft 365 sign-in; now in demo.</li>
                             <li>Support OT/SCADA security assessments, and lead incident response and staff awareness for user-facing security events.</li>
                         </ul>
-                        <p class="entry-note">Case studies are in <a href="#work">Selected work</a>.</p>
+                        <p class="entry-note">All twelve case studies in <a href="#work">Selected work</a> come from this role.</p>
                     </div>
+                    <p class="row-label">2025 – Present</p>
                 </article>
 
                 <article class="entry row">
-                    <p class="row-label">Jul 2023 – Jul 2024</p>
                     <div>
                         <h3>Business / System Analyst (GEES)</h3>
                         <p class="org">PETRONAS Carigali Sdn Bhd · Exploration and production arm of PETRONAS</p>
@@ -395,15 +383,16 @@
                             <li>Took part in user acceptance testing (UAT) of digital logistics tools before production rollout.</li>
                         </ul>
                     </div>
+                    <p class="row-label">Jul 2023 – Jul 2024</p>
                 </article>
 
                 <article class="entry row">
-                    <p class="row-label">Sep 2022 – Jan 2023 <span class="row-label-note">5 months</span></p>
                     <div>
                         <h3>Web Developer Intern</h3>
                         <p class="org">UiTM Technoventure</p>
                         <p class="entry-text">Built web pages and forms with HTML, CSS and PHP, and managed the MySQL database for an internal web application.</p>
                     </div>
+                    <p class="row-label">Sep 2022 – Jan 2023 <span class="row-label-note">5 months</span></p>
                 </article>
             </div>
         </section>
@@ -426,13 +415,13 @@
                     </ul></dd>
                 </div>
                 <div class="entry row">
-                    <dt class="row-label row-label-strong">Security &amp; compliance</dt>
+                    <dt class="row-label row-label-strong">Security and compliance</dt>
                     <dd><ul class="inline-list">
                         <li>ISO/IEC 27001:2022</li><li>CIS Benchmarks</li><li>PDPA</li><li>Incident Response</li><li>Endpoint Hardening</li>
                     </ul></dd>
                 </div>
                 <div class="entry row">
-                    <dt class="row-label row-label-strong">Automation &amp; data</dt>
+                    <dt class="row-label row-label-strong">Automation and data</dt>
                     <dd><ul class="inline-list">
                         <li>PowerShell</li><li>Python</li><li>Claude (AI skills)</li><li>SQL</li><li>Git</li><li>Power BI</li><li>Excel</li><li>HTML / CSS / JavaScript</li>
                     </ul></dd>
@@ -500,7 +489,7 @@
         <!-- Contact -->
         <section id="contact" class="section" aria-labelledby="contact-title">
             <h2 id="contact-title">Contact</h2>
-            <p class="section-intro">Open to roles and conversations in digital infrastructure, IT operations and systems engineering. Email is the fastest way to reach me.</p>
+            <p class="section-intro">Open to infrastructure, systems and security roles. Email is the fastest way to reach me.</p>
 
             <dl class="entries summary-list contact">
                 <div class="entry row">
@@ -529,7 +518,7 @@
                 </div>
                 <div class="entry row">
                     <dt class="row-label">Location</dt>
-                    <dd>Kajang, Selangor, Malaysia</dd>
+                    <dd>Kajang, Selangor, Malaysia (near Kuala Lumpur)</dd>
                 </div>
             </dl>
         </section>
@@ -538,7 +527,6 @@
 
     <footer class="site-footer page">
         <p>© 2026 Muhammad Haikal Fitri</p>
-        <p>Built with plain HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</p>
     </footer>
 
     <script src="javascript/script.js"></script>

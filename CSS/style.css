@@ -41,6 +41,7 @@
   --button-hover: #26314f;
   --selection: #d7e1ff;
   --focus: #1f4cc4;
+  --scrollbar: #7f8699;
 
   --font: "Schibsted Grotesk", "Schibsted Fallback", system-ui, sans-serif;
 
@@ -58,7 +59,7 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --reveal: 380ms;
 
-  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 6 8 10.5 12.5 6' fill='none' stroke='%23000' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 6 8 10.5 12.5 6' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --copy: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'%3E%3Crect x='5.25' y='5.25' width='8' height='8.5' rx='1.25'/%3E%3Cpath d='M10.75 5.25V3.5a1.25 1.25 0 0 0-1.25-1.25H4A1.25 1.25 0 0 0 2.75 3.5V10A1.25 1.25 0 0 0 4 11.25h1.25'/%3E%3C/g%3E%3C/svg%3E");
 }
 
@@ -78,6 +79,7 @@
     --button-hover: #c9d3e8;
     --selection: #2d4a8f;
     --focus: #9fbaff;
+    --scrollbar: #6e7a99;
   }
 }
 
@@ -103,7 +105,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scrollbar-color: var(--rule-strong) var(--bg);
+  scrollbar-color: var(--scrollbar) var(--bg);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -132,6 +134,7 @@ body {
 h1,
 h2,
 h3,
+h4,
 p,
 ul,
 dl,
@@ -164,9 +167,11 @@ a {
   text-underline-offset: 0.2em;
 }
 
-a:hover {
-  color: var(--link-hover);
-  text-decoration-thickness: 2px;
+@media (hover: hover) {
+  a:hover {
+    color: var(--link-hover);
+    text-decoration-thickness: 2px;
+  }
 }
 
 :focus-visible {
@@ -174,10 +179,26 @@ a:hover {
   outline-offset: 3px;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
 /* ---------- Layout ---------- */
 
 .page {
-  width: min(100% - 2 * var(--gutter), 59rem);
+  width: min(100% - 2 * var(--gutter), 60rem);
   margin-left: auto;
   margin-right: auto;
 }
@@ -198,7 +219,7 @@ a:hover {
 
 .section {
   border-top: 1px solid var(--rule);
-  padding-top: clamp(2.75rem, 4.5vw, 3.5rem);
+  padding-top: clamp(2.5rem, 4vw, 2.75rem);
   padding-bottom: clamp(2.75rem, 4.5vw, 3.5rem);
 }
 
@@ -217,6 +238,12 @@ a:hover {
   gap: 0.5rem 1.5rem;
 }
 
+/* The button keeps its 44px target but doesn't make the heading row taller. */
+.section-head .text-button {
+  margin-top: -0.3125rem;
+  margin-bottom: -0.3125rem;
+}
+
 .section-intro {
   margin-top: 0.75rem;
   max-width: 62ch;
@@ -226,8 +253,8 @@ a:hover {
 /* ---------- Profile ---------- */
 
 .profile {
-  padding-top: clamp(2.25rem, 5vw, 3.5rem);
-  padding-bottom: clamp(2.5rem, 4.5vw, 3.25rem);
+  padding-top: clamp(2rem, 4vw, 2.5rem);
+  padding-bottom: 2rem;
   row-gap: 1.25rem;
 }
 
@@ -264,7 +291,7 @@ a:hover {
 .role {
   margin-top: 0.75rem;
   font-size: var(--step-1);
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.4;
 }
 
@@ -275,15 +302,20 @@ a:hover {
   color: var(--muted);
 }
 
+.print-contact {
+  display: none;
+}
+
 .lead {
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
   max-width: 36em;
   font-size: var(--step-2);
   line-height: 1.45;
 }
 
+/* The bio follows the buttons and links, so the actions sit in a phone's first screen. */
 .bio {
-  margin-top: 0.875rem;
+  margin-top: 0.75rem;
   max-width: 64ch;
   color: var(--ink-2);
 }
@@ -292,7 +324,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
 }
 
 .button {
@@ -312,22 +344,24 @@ a:hover {
   transition: background-color 160ms ease-out, border-color 160ms ease-out;
 }
 
-.button:hover {
-  border-color: var(--button-hover);
-  background: var(--button-hover);
-  color: var(--button-ink);
-}
-
 .button-secondary {
   border-color: var(--ink);
   background: transparent;
   color: var(--ink);
 }
 
-.button-secondary:hover {
-  border-color: var(--ink);
-  background: var(--tint);
-  color: var(--ink);
+@media (hover: hover) {
+  .button:hover {
+    border-color: var(--button-hover);
+    background: var(--button-hover);
+    color: var(--button-ink);
+  }
+
+  .button-secondary:hover {
+    border-color: var(--ink);
+    background: var(--tint);
+    color: var(--ink);
+  }
 }
 
 .button-icon {
@@ -339,7 +373,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   column-gap: 1.5rem;
-  margin-top: 0.75rem;
+  margin-top: 0.5rem;
   padding: 0;
   list-style: none;
 }
@@ -348,6 +382,67 @@ a:hover {
   display: inline-block;
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
+}
+
+/* Contents: a static list of the page's sections (no sticky bar). On wide screens it
+   sits in the label column under the portrait; on phones it follows the profile. */
+.contents {
+  margin-top: 0.75rem;
+}
+
+.contents-title {
+  font-size: var(--step--1);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.contents-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  margin-top: 0.25rem;
+  padding: 0;
+  list-style: none;
+  font-size: var(--step--1);
+}
+
+.contents-list a {
+  display: inline-block;
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+
+@media (min-width: 46rem) {
+  .profile {
+    grid-template-rows: auto 1fr;
+  }
+
+  .portrait {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .profile-body {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .contents {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 0.5rem;
+  }
+
+  .contents-list {
+    display: block;
+  }
+
+  .contents-list a {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
 }
 
 /* ---------- Selected work ---------- */
@@ -366,11 +461,13 @@ a:hover {
   cursor: pointer;
 }
 
-.text-button:hover {
-  color: var(--link-hover);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
+@media (hover: hover) {
+  .text-button:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
 }
 
 #toggle-all::after {
@@ -388,7 +485,7 @@ a:hover {
 }
 
 .group {
-  margin-top: clamp(1.75rem, 3vw, 2.25rem);
+  margin-top: clamp(1.5rem, 2.5vw, 1.75rem);
 }
 
 .group-title {
@@ -427,6 +524,11 @@ a:hover {
   border-bottom: 1px solid var(--rule);
 }
 
+/* Consecutive case groups share one rule: the next group's first row. */
+.group:has(+ .group .cases) .case:last-child {
+  border-bottom: 0;
+}
+
 .case summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -442,9 +544,16 @@ a:hover {
   display: none;
 }
 
-.case-head {
-  display: block;
+/* Title and summary sentence stack in the first column; the chevron spans both rows. */
+.case-title,
+.case-sum {
+  grid-column: 1;
   min-width: 0;
+}
+
+.case summary > .chevron {
+  grid-column: 2;
+  grid-row: 1 / span 2;
 }
 
 .case-title {
@@ -462,12 +571,17 @@ a:hover {
   color: var(--ink-2);
 }
 
-.case-flag {
-  display: block;
-  margin-top: 0.5rem;
+/* A line under a closed case with links that work without opening it. */
+.case-try {
+  margin-top: -0.375rem;
+  padding-bottom: 1.125rem;
+  padding-right: 3.25rem;
   font-size: var(--step--1);
-  font-weight: 600;
   color: var(--ink-2);
+}
+
+.case[open] + .case-try {
+  display: none;
 }
 
 .chevron {
@@ -496,15 +610,17 @@ a:hover {
   transform: rotate(180deg);
 }
 
-.case summary:hover .case-title {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-}
+@media (hover: hover) {
+  .case summary:hover .case-title {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
 
-.case summary:hover .chevron {
-  border-color: var(--ink-2);
-  background: var(--tint);
+  .case summary:hover .chevron {
+    border-color: var(--ink-2);
+    background: var(--tint);
+  }
 }
 
 /* The one authored motion: a case study opens in place with an eased height reveal.
@@ -574,6 +690,10 @@ a:hover {
   content: ", " / "";
 }
 
+.earlier-body {
+  container-type: inline-size;
+}
+
 .earlier p {
   max-width: 62ch;
   color: var(--ink-2);
@@ -587,14 +707,23 @@ a:hover {
 }
 
 .earlier-list li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 1.5rem;
+  display: grid;
+  row-gap: 0.25rem;
   padding-top: 0.875rem;
   padding-bottom: 0.875rem;
-  border-bottom: 1px solid var(--rule);
+}
+
+/* Name on the left, links on the right, whatever the name's length. */
+@container (min-width: 34rem) {
+  .earlier-list li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    column-gap: 1.5rem;
+  }
+}
+
+.earlier-list li + li {
+  border-top: 1px solid var(--rule);
 }
 
 .earlier-name {
@@ -632,6 +761,12 @@ a:hover {
 
 .row-label-note {
   display: block;
+}
+
+/* In Experience the dates follow the job title in the source (heading first for screen
+   readers) and are drawn in the label column, or above the title on phones. */
+#experience .entry > .row-label {
+  order: -1;
 }
 
 .row-label-strong {
@@ -705,11 +840,16 @@ a:hover {
 .summary-list .entry {
   padding-top: 0.875rem;
   padding-bottom: 0.875rem;
-  border-bottom: 1px solid var(--rule);
 }
 
+/* Rules between rows; the next section's rule (or the footer's) closes the list. */
 .summary-list .entry + .entry {
   margin-top: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.summary-list dd {
+  overflow-wrap: anywhere;
 }
 
 .contact-email {
@@ -733,8 +873,14 @@ a:hover {
   color: var(--muted);
 }
 
+/* Stays in the accessibility tree while empty, so the message is announced. */
 .copy-status:empty {
-  display: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* ---------- Footer ---------- */
@@ -753,6 +899,28 @@ a:hover {
 
 .site-footer p {
   margin: 0;
+}
+
+/* ---------- Forced colours (Windows contrast themes) ---------- */
+
+@media (forced-colors: active) {
+  .chevron::before {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+
+  #toggle-all::after,
+  .copy-button::before {
+    forced-color-adjust: none;
+    background: ButtonText;
+  }
+
+  .text-button {
+    padding-left: 0.625rem;
+    padding-right: 0.625rem;
+    border: 1px solid ButtonText;
+    border-radius: 0.375rem;
+  }
 }
 
 /* ---------- Reduced motion ---------- */
@@ -788,6 +956,7 @@ a:hover {
     --button-hover: #000000;
     --selection: #d7e1ff;
     --focus: #000000;
+    --scrollbar: #888888;
   }
 
   html {
@@ -801,17 +970,52 @@ a:hover {
 
   .actions,
   .profile-links,
+  .contents,
   #toggle-all,
+  .case-try,
   .copy-button,
   .copy-status,
-  .chevron,
-  .site-footer p + p {
+  .chevron {
     display: none !important;
+  }
+
+  .print-contact {
+    display: block;
+    margin-top: 0.375rem;
+    color: var(--ink-2);
   }
 
   .row {
     grid-template-columns: 9rem minmax(0, 1fr);
     column-gap: 1.5rem;
+  }
+
+  /* On paper the CV comes first (experience, skills, education, contact), then the
+     case studies from a new page. */
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #experience {
+    order: 1;
+  }
+
+  #skills {
+    order: 2;
+  }
+
+  #credentials {
+    order: 3;
+  }
+
+  #contact {
+    order: 4;
+  }
+
+  #work {
+    order: 5;
+    break-before: page;
   }
 
   .profile {
@@ -855,6 +1059,15 @@ a:hover {
     padding-bottom: 0.75rem;
   }
 
+  /* Printed URLs make the links column wide, so stack name and links. */
+  .earlier-list li {
+    display: block;
+  }
+
+  .earlier-links {
+    margin-top: 0.125rem;
+  }
+
   a {
     color: inherit;
   }
@@ -866,6 +1079,8 @@ a:hover {
 
   h2,
   h3,
+  .section-head,
+  .section-intro,
   .case summary {
     break-after: avoid;
   }

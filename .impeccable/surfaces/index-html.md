@@ -32,8 +32,17 @@ OWN-WORLD: White ground; ink #141c31, the navy of the portrait's backdrop; one l
 
 STORY: Within seconds the visitor sees who he is, the scope he carries and how to reach him. Technical readers open any of the twelve case studies in place. Everyone ends at a contact list where each method is one tap.
 
-FIRST VIEWPORT: Desktop: a 60rem centred column. The label column holds the round portrait; the content column holds the name (about 52px, bold), role and location lines, the scope sentence at about 22px, then [Download résumé] [Email me] with LinkedIn, GitHub and WhatsApp as plain links. "Selected work" and its first rows start above the fold. Mobile: same order stacked, buttons inside the first screen.
+FIRST VIEWPORT: Desktop: a 60rem centred column. The label column holds the round portrait and, under it, a static contents list (GOV.UK pattern: plain links to the sections, no sticky bar). The content column holds the name (about 52px, bold), the role line with Cypark glossed ("a renewable-energy company"), the location line, the scope sentence at about 22px, then [Download résumé] [Email me] with Résumé in Word, LinkedIn, GitHub, WhatsApp and the phone number as plain links, then a short bio (IT/OT, standards, a year at PETRONAS, glossed). "Selected work" and its first two rows start above the fold at 1440×900. Mobile: the same order stacked, so the buttons and links sit inside the first screen (390×664 with browser chrome); the contents list follows the bio.
 
-FORM: the canon card (category standard), chosen by the user over the roll; not on the grounded list. seed: 1cc0ac66b0619867. Craft bar: résumé-profile sites + GOV.UK clarity. Signature interaction: case studies open in place with an eased height reveal and an "Open all" control; printing gives a full CV with every case study open.
+FORM: the canon card (category standard), chosen by the user over the roll; not on the grounded list. seed:1cc0ac66b0619867. Craft bar: résumé-profile sites + GOV.UK clarity. Signature interaction: case studies open in place with an eased height reveal and an "Open all" control; printing gives a full CV (profile with a contact line, experience, skills, education, contact) followed by every case study open, from a new page.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+## Amendments
+
+- 2026-12-10, after finish review round 1 (disposition: fix); revised 2026-12-17 after the adversarial triage of that review. Contract changes, each from a confirmed finding:
+  - The column is built at 60rem, as written above. It was 59rem; at 60rem the role line with the Cypark gloss fits on one line at desktop widths.
+  - The role line glosses Cypark, the bio carries the IT/OT sentence, and the link row gains the phone number. PRODUCT.md principle 5 keeps the phone close; regional readers need to know what Cypark is.
+  - A static contents list goes in the label column under the portrait, where it adds no height, and after the bio on phones. It is not a header and not sticky. The page runs 6 to 10 screens, and "hard to skim" is on the user's avoid list.
+  - The bio moves after the buttons and links in the source, at every width, so an action is visible in the first screen of a phone with browser chrome. A source move rather than a phone-only reorder: phones show the desktop order, and screen readers read what is shown.
+  - Print puts the CV parts first and the case studies after them, from a new page.
