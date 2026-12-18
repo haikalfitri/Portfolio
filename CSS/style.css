@@ -179,10 +179,6 @@ a {
   outline-offset: 3px;
 }
 
-.nowrap {
-  white-space: nowrap;
-}
-
 .visually-hidden {
   position: absolute !important;
   width: 1px !important;
@@ -293,6 +289,8 @@ a {
   font-size: var(--step-1);
   font-weight: 400;
   line-height: 1.4;
+  /* One line from about 976px; narrower, balanced lines, so "company" never sits alone. */
+  text-wrap: balance;
 }
 
 .meta {
