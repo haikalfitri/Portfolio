@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T17:46:40Z",
+  "title": "Design System: Haikal Fitri Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Portrait Navy",
+        "description": "Headings and body text in light mode and the solid button's fill; the portrait's backdrop. 16.93:1 on white.",
+        "tonalRamp": [
+          "#080b13",
+          "#1e2432",
+          "#373f54",
+          "#535d76",
+          "#75809a",
+          "#9aa4bd",
+          "#c2cade",
+          "#e9eefb"
+        ]
+      },
+      "ink-dark": {
+        "role": "primary",
+        "displayName": "Frost",
+        "description": "Dark-mode ink and the dark-mode fill of the solid button. 14.97:1 on Portrait Navy.",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232427",
+          "#3e4044",
+          "#5b5e63",
+          "#7e8085",
+          "#a2a5aa",
+          "#c8cace",
+          "#edeef1"
+        ]
+      },
+      "button-hover": {
+        "role": "primary",
+        "displayName": "Dusk Navy",
+        "description": "The solid button under a pointer, light mode.",
+        "tonalRamp": [
+          "#070b15",
+          "#1c2337",
+          "#343f5a",
+          "#505d7d",
+          "#7280a2",
+          "#97a4c5",
+          "#c0cae5",
+          "#e8eefe"
+        ]
+      },
+      "button-hover-dark": {
+        "role": "primary",
+        "displayName": "Pale Steel",
+        "description": "The solid button under a pointer, dark mode.",
+        "tonalRamp": [
+          "#090b11",
+          "#1f242f",
+          "#39404f",
+          "#555e6f",
+          "#778093",
+          "#9ca5b7",
+          "#c4cbd9",
+          "#eaeff7"
+        ]
+      },
+      "link": {
+        "role": "secondary",
+        "displayName": "Cobalt",
+        "description": "Links, text buttons and their icons, the focus ring, the caret and the tap highlight. 7.27:1 on white.",
+        "tonalRamp": [
+          "#00052c",
+          "#031863",
+          "#0e3298",
+          "#2451c7",
+          "#4477f1",
+          "#76a2ff",
+          "#b1cbfe",
+          "#e7efff"
+        ]
+      },
+      "link-dark": {
+        "role": "secondary",
+        "displayName": "Periwinkle",
+        "description": "Links, text buttons and the focus ring in dark mode. 8.82:1 on Portrait Navy.",
+        "tonalRamp": [
+          "#050a1d",
+          "#152146",
+          "#2b3c6f",
+          "#455a97",
+          "#657ebe",
+          "#8ba3df",
+          "#b6cafa",
+          "#e7eeff"
+        ]
+      },
+      "link-hover": {
+        "role": "secondary",
+        "displayName": "Deep Cobalt",
+        "description": "Links and text buttons under a pointer, with a 2px underline. 9.92:1 on white.",
+        "tonalRamp": [
+          "#010727",
+          "#061c5a",
+          "#16378b",
+          "#2d55b7",
+          "#4d7ae1",
+          "#77a2fe",
+          "#b1cbff",
+          "#e7efff"
+        ]
+      },
+      "link-hover-dark": {
+        "role": "secondary",
+        "displayName": "Pale Periwinkle",
+        "description": "Link and text-button hover in dark mode. 11.66:1 on Portrait Navy.",
+        "tonalRamp": [
+          "#070b15",
+          "#1c2338",
+          "#343f5c",
+          "#505c7f",
+          "#717fa4",
+          "#96a4c7",
+          "#bfcae6",
+          "#e8eeff"
+        ]
+      },
+      "selection": {
+        "role": "secondary",
+        "displayName": "Ice Blue",
+        "description": "Selected text in light mode; the ink stays the text colour (12.98:1).",
+        "tonalRamp": [
+          "#080b13",
+          "#1f2332",
+          "#383f54",
+          "#555d76",
+          "#777f9a",
+          "#9ca4bd",
+          "#c3cade",
+          "#eaeefb"
+        ]
+      },
+      "selection-dark": {
+        "role": "secondary",
+        "displayName": "Denim",
+        "description": "Selected text in dark mode; Frost stays the text colour (7.46:1).",
+        "tonalRamp": [
+          "#03091f",
+          "#0f214b",
+          "#233c77",
+          "#3c5a9f",
+          "#5d7ec7",
+          "#83a3e8",
+          "#b2cbfe",
+          "#e7efff"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "description": "The light-mode page and the text on the solid button.",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232426",
+          "#3e4042",
+          "#5c5e61",
+          "#7e8084",
+          "#a3a5a8",
+          "#c9cacd",
+          "#eeeef0"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Portrait Navy",
+        "description": "The dark-mode page: the portrait's navy backdrop, the same value as `ink`.",
+        "tonalRamp": [
+          "#080b13",
+          "#1e2432",
+          "#373f54",
+          "#535d76",
+          "#75809a",
+          "#9aa4bd",
+          "#c2cade",
+          "#e9eefb"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "description": "Secondary text: bio, intros, case-study summaries, organisation lines, field names, the Contents title and the chevrons. 10.31:1.",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2431",
+          "#383f52",
+          "#545d74",
+          "#768098",
+          "#9ba4bb",
+          "#c3cadd",
+          "#eaeefa"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Pale Slate",
+        "description": "Secondary text in dark mode. 10.84:1.",
+        "tonalRamp": [
+          "#0a0b0f",
+          "#21242b",
+          "#3b4049",
+          "#595e69",
+          "#7b808c",
+          "#9fa5b0",
+          "#c6cad3",
+          "#eceef4"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Navy Grey",
+        "description": "Label-column dates and contact methods, the meta line, notes, list markers and the footer. 6.26:1.",
+        "tonalRamp": [
+          "#090b11",
+          "#202430",
+          "#393f50",
+          "#565d71",
+          "#788095",
+          "#9da4b9",
+          "#c4cadb",
+          "#ebeef8"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Fog Grey",
+        "description": "Labels and notes in dark mode. 7.27:1.",
+        "tonalRamp": [
+          "#090b10",
+          "#20242e",
+          "#3a404e",
+          "#565d6e",
+          "#798092",
+          "#9da4b5",
+          "#c5cad8",
+          "#ebeef7"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "description": "The 1px rules that open each section and separate list rows.",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222428",
+          "#3d4046",
+          "#5a5e65",
+          "#7d8088",
+          "#a1a5ac",
+          "#c8cad1",
+          "#edeef2"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Hairline Navy",
+        "description": "The 1px rules in dark mode.",
+        "tonalRamp": [
+          "#080b14",
+          "#1d2335",
+          "#363f57",
+          "#525d7a",
+          "#74809e",
+          "#99a4c1",
+          "#c1cae2",
+          "#e9eefd"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Ring Grey",
+        "description": "The 1px ring around each case-study chevron.",
+        "tonalRamp": [
+          "#090b0f",
+          "#20242c",
+          "#3b404b",
+          "#575e6c",
+          "#7a808f",
+          "#9ea5b3",
+          "#c5cad6",
+          "#ebeef5"
+        ]
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Storm Grey",
+        "description": "The chevron ring and the portrait's edge in dark mode.",
+        "tonalRamp": [
+          "#080b14",
+          "#1d2335",
+          "#363f57",
+          "#525d7a",
+          "#747f9f",
+          "#99a4c1",
+          "#c1cae2",
+          "#e9eefd"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "description": "Hover fill of the outline button and the chevron ring; the portrait's placeholder.",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232426",
+          "#3e4042",
+          "#5c5e61",
+          "#7e8084",
+          "#a3a5a8",
+          "#c9cacd",
+          "#eeeef0"
+        ]
+      },
+      "tint-dark": {
+        "role": "neutral",
+        "displayName": "Midnight",
+        "description": "Hover fill and portrait placeholder in dark mode.",
+        "tonalRamp": [
+          "#070b15",
+          "#1c2337",
+          "#353f5a",
+          "#515c7d",
+          "#737fa2",
+          "#98a4c5",
+          "#c0cae4",
+          "#e8eefe"
+        ]
+      },
+      "scrollbar": {
+        "role": "neutral",
+        "displayName": "Pewter",
+        "description": "The scrollbar thumb, on a track of the page colour. 3.64:1.",
+        "tonalRamp": [
+          "#090b10",
+          "#20242e",
+          "#3a3f4e",
+          "#575d6f",
+          "#798092",
+          "#9ea4b6",
+          "#c5cad8",
+          "#ebeef7"
+        ]
+      },
+      "scrollbar-dark": {
+        "role": "neutral",
+        "displayName": "Dark Pewter",
+        "description": "The scrollbar thumb in dark mode. 3.96:1.",
+        "tonalRamp": [
+          "#080b14",
+          "#1d2335",
+          "#363f57",
+          "#525d7a",
+          "#74809f",
+          "#99a4c1",
+          "#c1cae2",
+          "#e9eefd"
+        ]
+      },
+      "ink-print": {
+        "role": "neutral",
+        "displayName": "Print Black",
+        "description": "Text and links on paper.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#606060",
+          "#838383",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "ink-2-print": {
+        "role": "neutral",
+        "displayName": "Print Grey",
+        "description": "Secondary text on paper: the bio, summaries, organisation lines, field names and the contact line.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#606060",
+          "#838383",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "muted-print": {
+        "role": "neutral",
+        "displayName": "Print Label Grey",
+        "description": "Labels and dates in the label column on paper.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#606060",
+          "#838383",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "rule-print": {
+        "role": "neutral",
+        "displayName": "Print Rule",
+        "description": "The 1px rules on paper.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#606060",
+          "#838383",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "rule-strong-print": {
+        "role": "neutral",
+        "displayName": "Print Ring",
+        "description": "The portrait's edge on paper, when the page is printed from a dark-mode system.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#424242",
+          "#606060",
+          "#838383",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name, once. Fluid: clamp(2.25rem, 1.6rem + 2.6vw, 3.25rem), 36px up to 400px wide and 52px from about 1015px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings. Fluid: clamp(1.5rem, 1.3rem + 0.8vw, 1.75rem), 24px up to 400px wide and 28px from 900px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The scope sentence under the name, up to 36em wide. Fluid: clamp(1.1875rem, 1.05rem + 0.6vw, 1.375rem)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Job titles, case-study titles (line-height 1.3) and sub-headings. The role line uses this size at 400 with a 1.4 line height."
+      },
+      "body-strong": {
+        "displayName": "Body strong",
+        "purpose": "Entry titles, case-study group headings and skill areas in the label column, project names and button text."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text, up to 64ch (62ch for summaries and intros)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Dates and contact methods in the label column, with tabular figures, and the meta line under the role."
+      },
+      "label-strong": {
+        "displayName": "Label strong",
+        "purpose": "Case-study field names and the Contents title, in Slate."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "reveal",
+        "value": "380ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The case-study height reveal and the chevron's 180° turn (--reveal and --ease)."
+      },
+      {
+        "name": "state-change",
+        "value": "160ms ease-out",
+        "purpose": "Background and border colour on the two buttons and the chevron ring under a pointer."
+      },
+      {
+        "name": "in-page-scroll",
+        "value": "smooth",
+        "purpose": "In-page links scroll smoothly when reduced motion is not set."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Every transition and animation under prefers-reduced-motion: reduce; case studies then open at once."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "label-column",
+        "value": "46rem"
+      },
+      {
+        "name": "wide-label-column",
+        "value": "64rem"
+      },
+      {
+        "name": "container-fields",
+        "value": "34rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one solid button, used once for Download résumé: Portrait Navy fill, white text, an optional 18px leading icon.",
+      "html": "<div class=\"ds-btn-primary-stage\"><button class=\"ds-btn-primary\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14\"/></svg>Download résumé</button></div>",
+      "css": ".ds-btn-primary-stage { padding: 1rem 1.25rem; background: var(--bg); }\n.ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0.625rem 1.25rem; border-radius: 0.375rem; font-family: var(--font); font-size: var(--step-0); font-weight: 600; line-height: 1.2; cursor: pointer; transition: background-color 160ms ease-out, border-color 160ms ease-out; border: 1px solid var(--button); background: var(--button); color: var(--button-ink); }\n.ds-btn-primary svg { flex: none; margin-left: -0.125rem; }\n.ds-btn-primary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n@media (hover: hover) { .ds-btn-primary:hover { border-color: var(--button-hover); background: var(--button-hover); color: var(--button-ink); } }\n@media (prefers-reduced-motion: reduce) { .ds-btn-primary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "The one outline button, used once for Email me: a 1px ink border that fills with Mist under a pointer.",
+      "html": "<div class=\"ds-btn-secondary-stage\"><button class=\"ds-btn-secondary\" type=\"button\">Email me</button></div>",
+      "css": ".ds-btn-secondary-stage { padding: 1rem 1.25rem; background: var(--bg); }\n.ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0.625rem 1.25rem; border-radius: 0.375rem; font-family: var(--font); font-size: var(--step-0); font-weight: 600; line-height: 1.2; cursor: pointer; transition: background-color 160ms ease-out, border-color 160ms ease-out; border: 1px solid var(--ink); background: transparent; color: var(--ink); }\n.ds-btn-secondary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n@media (hover: hover) { .ds-btn-secondary:hover { border-color: var(--ink); background: var(--tint); color: var(--ink); } }\n@media (prefers-reduced-motion: reduce) { .ds-btn-secondary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "text-button",
+      "description": "Cobalt semibold text with a 16px line icon and no frame, at least 2.75rem tall: Open all beside Selected work, Copy address in Contact.",
+      "html": "<div class=\"ds-text-btns\"><button class=\"ds-text-btn\" type=\"button\">Open all<svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 6 8 10.5 12.5 6\"/></svg></button><button class=\"ds-text-btn\" type=\"button\"><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5.25\" y=\"5.25\" width=\"8\" height=\"8.5\" rx=\"1.25\"/><path d=\"M10.75 5.25V3.5a1.25 1.25 0 0 0-1.25-1.25H4A1.25 1.25 0 0 0 2.75 3.5V10A1.25 1.25 0 0 0 4 11.25h1.25\"/></svg>Copy address</button></div>",
+      "css": ".ds-text-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem; padding: 1rem 1.25rem; background: var(--bg); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-text-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0; border: 0; background: none; color: var(--link); font: inherit; font-weight: 600; cursor: pointer; }\n.ds-text-btn svg { flex: none; }\n.ds-text-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n@media (hover: hover) { .ds-text-btn:hover { color: var(--link-hover); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; } }\n@media (forced-colors: active) { .ds-text-btn { padding-left: 0.625rem; padding-right: 0.625rem; border: 1px solid ButtonText; border-radius: 0.375rem; } }"
+    },
+    {
+      "name": "Links",
+      "kind": "nav",
+      "refersTo": "link",
+      "description": "Cobalt links with a 1px underline at a 0.2em offset, in running text and in the profile's wrapping link row.",
+      "html": "<div class=\"ds-links\"><p class=\"ds-links-text\">Two earlier data projects, each with a report and code. My analyst year at PETRONAS Carigali is under <a href=\"#experience\">Experience</a>.</p><ul class=\"ds-link-row\"><li><a href=\"#\">Résumé in Word</a></li><li><a href=\"#\">LinkedIn</a></li><li><a href=\"#\">GitHub</a></li></ul></div>",
+      "css": ".ds-links { max-width: 40rem; padding: 1rem 1.25rem; background: var(--bg); color: var(--ink-2); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-links-text { margin: 0; max-width: 62ch; text-wrap: pretty; }\n.ds-links a { color: var(--link); text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }\n.ds-links a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n@media (hover: hover) { .ds-links a:hover { color: var(--link-hover); text-decoration-thickness: 2px; } }\n.ds-link-row { display: flex; flex-wrap: wrap; column-gap: 1.5rem; margin: 0.5rem 0 0; padding: 0; list-style: none; }\n.ds-link-row a { display: inline-block; padding-top: 0.5rem; padding-bottom: 0.5rem; }"
+    },
+    {
+      "name": "Contents",
+      "kind": "nav",
+      "refersTo": "link",
+      "description": "A static list of the five sections under a 15px semibold title in Slate; vertical in the label column from 46rem, wrapping inline on phones. Never sticky.",
+      "html": "<nav class=\"ds-contents\" aria-labelledby=\"ds-contents-title\"><h2 class=\"ds-contents-title\" id=\"ds-contents-title\">Contents</h2><ul class=\"ds-contents-list\"><li><a href=\"#work\">Selected work</a></li><li><a href=\"#experience\">Experience</a></li><li><a href=\"#skills\">Skills</a></li><li><a href=\"#credentials\">Education and certifications</a></li><li><a href=\"#contact\">Contact</a></li></ul></nav>",
+      "css": ".ds-contents { width: var(--label); padding: 1rem 1.25rem; background: var(--bg); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-contents-title { margin: 0; font-size: var(--step--1); font-weight: 600; line-height: 1.5; color: var(--ink-2); }\n.ds-contents-list { margin: 0.25rem 0 0; padding: 0; list-style: none; font-size: var(--step--1); }\n.ds-contents-list a { display: inline-block; padding-top: 0.25rem; padding-bottom: 0.25rem; color: var(--link); text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }\n.ds-contents-list a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n@media (hover: hover) { .ds-contents-list a:hover { color: var(--link-hover); text-decoration-thickness: 2px; } }"
+    },
+    {
+      "name": "Case-study row",
+      "kind": "custom",
+      "refersTo": "case-row",
+      "description": "The signature disclosure row: title over a one-line summary, a 2rem chevron ring, 1px rules, and an eased height reveal into labelled fields.",
+      "html": "<div class=\"ds-cases\"><div class=\"ds-group\"><h3 class=\"ds-group-title\">Infrastructure and networks</h3><div><details class=\"ds-case\"><summary><h4 class=\"ds-case-title\">Multi-site Network &amp; IT/OT Segmentation</h4><span class=\"ds-case-sum\">Switching, VLANs and firewall rules across HQ and remote sites, with control-system networks kept separate from corporate IT.</span><span class=\"ds-chevron\" aria-hidden=\"true\"><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 6 8 10.5 12.5 6\"/></svg></span></summary><div class=\"ds-case-body\"><dl class=\"ds-fields\"><div><dt>Context</dt><dd>A multi-site network (HQ plus remote sites) where operational-technology (SCADA) networks run alongside corporate IT.</dd></div><div><dt>Problem</dt><dd>Mixed IT/OT environments need reliable connectivity and clear segmentation, so a problem on the corporate side can't reach control systems.</dd></div><div><dt>Skills and tools</dt><dd><ul class=\"ds-inline\"><li>HPE / Aruba</li><li>VLANs</li><li>Palo Alto PAN-OS</li><li>SCADA / OT</li><li>Network Documentation</li></ul></dd></div></dl></div></details><details class=\"ds-case\"><summary><h4 class=\"ds-case-title\">Proxmox Virtualisation &amp; Backup Management</h4><span class=\"ds-case-sum\">Proxmox VE nodes running Active Directory and business workloads, with scheduled backups, snapshots and replication.</span><span class=\"ds-chevron\" aria-hidden=\"true\"><svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 6 8 10.5 12.5 6\"/></svg></span></summary><div class=\"ds-case-body\"><dl class=\"ds-fields\"><div><dt>Problem</dt><dd>Active Directory and business workloads run across several Proxmox nodes and needed reliable provisioning, isolation and a recovery path.</dd></div><div><dt>Skills and tools</dt><dd><ul class=\"ds-inline\"><li>Proxmox</li><li>Virtualisation</li><li>PBS</li><li>Backup</li><li>Linux</li><li>Active Directory</li></ul></dd></div></dl></div></details></div></div></div>",
+      "css": ".ds-cases { container-type: inline-size; interpolate-size: allow-keywords; max-width: 60rem; padding: 0.5rem 1.25rem 1rem; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-group { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 0.5rem; }\n.ds-group-title { margin: 0; font-size: var(--step-0); font-weight: 600; line-height: 1.35; }\n@container (min-width: 42rem) { .ds-group { grid-template-columns: var(--label) minmax(0, 1fr); column-gap: var(--gap); } .ds-group-title { align-self: start; padding-top: 1.125rem; } }\n.ds-case { border-top: 1px solid var(--rule); }\n.ds-case:last-child { border-bottom: 1px solid var(--rule); }\n.ds-case summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; column-gap: 1.25rem; padding-top: 1.125rem; padding-bottom: 1.125rem; list-style: none; cursor: pointer; }\n.ds-case summary::-webkit-details-marker { display: none; }\n.ds-case summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }\n.ds-case-title, .ds-case-sum { grid-column: 1; min-width: 0; }\n.ds-case-title { display: block; margin: 0; font-size: var(--step-1); font-weight: 600; line-height: 1.3; text-wrap: balance; }\n.ds-case-sum { display: block; margin-top: 0.375rem; max-width: 62ch; line-height: 1.5; color: var(--ink-2); }\n.ds-chevron { grid-column: 2; grid-row: 1 / span 2; display: grid; place-items: center; width: 2rem; height: 2rem; margin-top: -0.25rem; box-sizing: border-box; border: 1px solid var(--rule-strong); border-radius: 50%; color: var(--ink-2); transition: background-color 160ms ease-out, border-color 160ms ease-out; }\n.ds-chevron svg { transition: transform var(--reveal) var(--ease); }\n.ds-case[open] .ds-chevron svg { transform: rotate(180deg); }\n@media (hover: hover) { .ds-case summary:hover .ds-case-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; } .ds-case summary:hover .ds-chevron { border-color: var(--ink-2); background: var(--tint); } }\n@media (prefers-reduced-motion: no-preference) { .ds-case::details-content { block-size: 0; overflow-y: clip; transition: block-size var(--reveal) var(--ease), content-visibility var(--reveal) var(--ease) allow-discrete; } .ds-case[open]::details-content { block-size: auto; } }\n@media (prefers-reduced-motion: reduce) { .ds-chevron, .ds-chevron svg { transition-duration: 0.01ms; } }\n.ds-case-body { container-type: inline-size; padding-bottom: 1.75rem; }\n.ds-fields { margin: 0; }\n.ds-fields > div + div { margin-top: 0.875rem; }\n.ds-fields dt { font-size: var(--step--1); font-weight: 600; line-height: 1.5; color: var(--ink-2); }\n.ds-fields dd { margin: 0.125rem 0 0; max-width: 64ch; text-wrap: pretty; }\n@container (min-width: 34rem) { .ds-fields > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); align-items: baseline; column-gap: 1.5rem; } .ds-fields dd { margin-top: 0; } }\n.ds-inline { display: inline; margin: 0; padding: 0; list-style: none; }\n.ds-inline li { display: inline; }\n.ds-inline li:not(:last-child)::after { content: \", \"; content: \", \" / \"\"; }"
+    },
+    {
+      "name": "Labelled rows",
+      "kind": "custom",
+      "refersTo": "summary-row",
+      "description": "A section opened by a 1px rule, then ruled label/content rows: the label in the 10rem column (12rem from 64rem), the value beside it, stacking when narrow.",
+      "html": "<section class=\"ds-rows-section\" aria-labelledby=\"ds-skills-title\"><h2 class=\"ds-h2\" id=\"ds-skills-title\">Skills</h2><dl class=\"ds-summary\"><div class=\"ds-row\"><dt class=\"ds-row-label ds-row-label-strong\">Infrastructure</dt><dd><ul class=\"ds-inline\"><li>Proxmox VE / PBS</li><li>HPE / Aruba Switching</li><li>VLAN Design</li><li>Palo Alto PAN-OS</li><li>pfSense</li><li>Wireshark</li><li>Remote Access (Splashtop)</li><li>SCADA / OT Networks</li><li>AWS (introductory)</li></ul></dd></div><div class=\"ds-row\"><dt class=\"ds-row-label ds-row-label-strong\">Security and compliance</dt><dd><ul class=\"ds-inline\"><li>ISO/IEC 27001:2022</li><li>CIS Benchmarks</li><li>PDPA</li><li>Incident Response</li><li>Endpoint Hardening</li></ul></dd></div></dl></section>",
+      "css": ".ds-rows-section { container-type: inline-size; max-width: 60rem; padding: clamp(2.5rem, 4vw, 2.75rem) 1.25rem 1rem; border-top: 1px solid var(--rule); background: var(--bg); color: var(--ink); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-h2 { margin: 0; font-size: var(--step-3); font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; text-wrap: balance; }\n.ds-summary { margin: clamp(1.75rem, 3vw, 2.25rem) 0 0; border-top: 1px solid var(--rule); }\n.ds-row { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 0.5rem; padding-top: 0.875rem; padding-bottom: 0.875rem; }\n.ds-row + .ds-row { border-top: 1px solid var(--rule); }\n@container (min-width: 42rem) { .ds-row { grid-template-columns: var(--label) minmax(0, 1fr); column-gap: var(--gap); align-items: baseline; } }\n.ds-row-label { font-size: var(--step--1); line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }\n.ds-row-label-strong { font-size: var(--step-0); font-weight: 600; color: var(--ink); }\n.ds-row dd { margin: 0; overflow-wrap: anywhere; }\n.ds-inline { display: inline; margin: 0; padding: 0; list-style: none; }\n.ds-inline li { display: inline; }\n.ds-inline li:not(:last-child)::after { content: \", \"; content: \", \" / \"\"; }"
+    },
+    {
+      "name": "Experience entry",
+      "kind": "custom",
+      "refersTo": "row-label",
+      "description": "Dates in Navy Grey with tabular figures in the label column (drawn first, read after the title), then title, organisation line and bullets with Navy Grey markers.",
+      "html": "<div class=\"ds-entry-wrap\"><article class=\"ds-entry\"><div><h3 class=\"ds-entry-title\">Engineer, Digital Infrastructure Support</h3><p class=\"ds-org\">Cypark Sdn Bhd · Renewable energy, Malaysia</p><ul class=\"ds-bullets\"><li>Support about 150 users across an HQ and eight sites: Proxmox virtualisation and backups, HPE and Aruba switching and VLANs, and Palo Alto firewall rules.</li><li>Administer Microsoft 365, Entra ID, Intune and SharePoint, and deployed ISO/IEC 27001:2022-aligned endpoint controls with Defender for Endpoint.</li></ul></div><p class=\"ds-entry-dates\">2025 – Present</p></article></div>",
+      "css": ".ds-entry-wrap { container-type: inline-size; max-width: 60rem; padding: 1.25rem; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: var(--step-0); line-height: 1.6; }\n.ds-entry { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 0.5rem; }\n@container (min-width: 42rem) { .ds-entry { grid-template-columns: var(--label) minmax(0, 1fr); column-gap: var(--gap); align-items: baseline; } }\n.ds-entry-dates { order: -1; margin: 0; font-size: var(--step--1); line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }\n.ds-entry-title { margin: 0; font-size: var(--step-1); font-weight: 600; line-height: 1.35; text-wrap: balance; }\n.ds-org { margin: 0.125rem 0 0; color: var(--ink-2); }\n.ds-bullets { max-width: 64ch; margin: 0.875rem 0 0; padding-left: 1.125rem; }\n.ds-bullets li { text-wrap: pretty; }\n.ds-bullets li + li { margin-top: 0.5rem; }\n.ds-bullets li::marker { color: var(--muted); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Labelled Record",
+    "overview": "The page is kept like a record. A narrow label column names each fact (a date, a skill area, a contact method, a group of case studies) and the content column beside it states the fact. Thin rules separate the rows. There are no cards or shadows, and the only saturated colour is the link blue.\n\nIt is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional résumé profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.\n\nLight is the default. When the system is dark, the page takes the navy of the portrait's backdrop and every role keeps its job with a lighter value. There is no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.",
+    "keyCharacteristics": [
+      "One family, Schibsted Grotesk, at 400, 600 and 700, self-hosted with a metric-matched fallback.",
+      "Navy ink (#141c31) taken from the portrait's backdrop, one link blue in the same hue, and greys tinted navy.",
+      "Label-column rows and 1px rules, with no cards, shadows, pills or gradients.",
+      "Underlined links, one solid button, one outline button and a 3px focus ring.",
+      "Case studies open in place with one eased height reveal.",
+      "The system picks light or dark, and print gives a CV."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Cobalt marks only what can be acted on: links, text buttons, the focus ring and the caret. Headings, labels, rules and the case-study chevrons stay navy or grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The Navy Tint Rule",
+        "body": "Every grey carries the navy hue. A pure neutral grey appears only in print.",
+        "section": "colors"
+      },
+      {
+        "name": "The System Theme Rule",
+        "body": "The page follows the operating system's light or dark setting and has no switch. Dark mode keeps every role and swaps each token for its `-dark` counterpart, and text stays above 4.5:1 on both grounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Schibsted Grotesk sets everything at 400, 600 and 700. No second face, no monospace, no italics (the font has none) and no uppercase or letter-spaced labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Dates Rule",
+        "body": "Text in the label column uses tabular figures, so date ranges line up from row to row.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Column Rule",
+        "body": "Below each section's heading and intro, content sits in rows: what the fact is on the left (a date, an area, a contact method, a group), the fact on the right. On phones the label stacks above.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "A 1px rule opens every section and separates the rows of a list made for scanning (case studies, earlier work, skills, contact). Longer entries (jobs, qualifications) are separated by space alone.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Nothing casts a shadow and nothing sits on a card. A hover or focus state changes a colour, an underline or an outline, and nothing lifts or moves.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Radii Rule",
+        "body": "A corner is square, rounded 0.375rem on a button, or fully round on the portrait and the chevron ring. Nothing else is rounded.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** put new content in label-column rows: a 15px Navy Grey label on the left (tabular figures for dates), the content on the right, stacking below 46rem.",
+      "**Do** separate scannable lists with 1px `rule` lines and longer entries with 2rem of space.",
+      "**Do** underline every link (1px at a 0.2em offset, 2px under a pointer) and keep Cobalt for what can be acted on.",
+      "**Do** use the `-dark` counterpart of every token in dark mode, and check text against 4.5:1 on both grounds.",
+      "**Do** keep the 3px Cobalt focus ring at a 3px offset on every control, buttons at least 3rem tall and text buttons at least 2.75rem.",
+      "**Do** keep motion to the case-study reveal (380ms on `cubic-bezier(0.16, 1, 0.3, 1)`), 160ms colour changes on hover and smooth in-page scrolling, and drop all of it under reduced motion.",
+      "**Do** draw icons as line SVG with a 1.5px rendered stroke in `currentColor`.",
+      "**Do** keep the print stylesheet in step with new sections: CV parts first, case studies open from a new page, addresses printed after links."
+    ],
+    "donts": [
+      "**Don't** add cards, shadows, pills or gradients.",
+      "**Don't** bring back the developer-portfolio costume: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header, numbered eyebrows or any small label set above a heading.",
+      "**Don't** add a second typeface, italics, or uppercase letter-spaced labels.",
+      "**Don't** add a light/dark switch or choose a theme for the visitor; the system setting decides.",
+      "**Don't** make the Contents list sticky or turn it into a header bar.",
+      "**Don't** colour headings, labels or rules blue.",
+      "**Don't** add a third button style or a second solid button; other actions are links or text buttons.",
+      "**Don't** draw rules or borders thicker than 1px. The heavier lines belong to state: the 2px hover underline and the 3px focus ring.",
+      "**Don't** round corners other than the buttons (0.375rem) and the circles of the portrait and the chevron ring."
+    ]
+  }
+}
