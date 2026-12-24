@@ -187,8 +187,8 @@ def build_story(styles):
                 "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
                 "Built AI skills (Claude) that draft incident reports, security alerts, downtime notices and meeting minutes "
                 "from short notes, using authorised tools only; estimated 80% fewer man-hours on these documents.",
-                "Use Claude in daily IT work, and explain how it works to colleagues getting started with it (about 50 staff use it).",
-                "Administer Microsoft 365, Entra ID and SharePoint, including identity, licensing and collaboration workspaces.",
+                "Administer Microsoft 365, Entra ID and SharePoint: identity, Conditional Access, licensing and workspaces.",
+                "Automating overseas access: staff who travel apply and can sign in from abroad for their trip dates only.",
                 "Evaluate vendor proposals for site security and monitoring systems, weighing capex against "
                 "managed-service options and flagging SLA and exit-clause risks.",
             ],
@@ -253,7 +253,7 @@ def build_story(styles):
         ),
         (
             "Microsoft Platform",
-            "Microsoft 365 Admin, Entra ID, Intune, Defender for Endpoint, Active Directory, "
+            "Microsoft 365 Admin, Entra ID, Conditional Access, Intune, Defender for Endpoint, Active Directory, "
             "SharePoint, Power Automate, Microsoft Graph",
         ),
         (
