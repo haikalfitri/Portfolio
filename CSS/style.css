@@ -822,7 +822,7 @@ a {
   padding-bottom: 0.875rem;
 }
 
-/* Rules between rows; the next section's rule (or the footer's) closes the list. */
+/* Rules between rows; the next section's rule closes the list. */
 .summary-list .entry + .entry {
   margin-top: 0;
   border-top: 1px solid var(--rule);
@@ -865,21 +865,7 @@ a {
 
 /* ---------- Footer ---------- */
 
-.site-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.25rem 2rem;
-  padding-top: 2rem;
-  padding-bottom: 3rem;
-  border-top: 1px solid var(--rule);
-  font-size: var(--step--1);
-  color: var(--muted);
-}
 
-.site-footer p {
-  margin: 0;
-}
 
 /* ---------- Forced colours (Windows contrast themes) ---------- */
 
@@ -1079,12 +1065,5 @@ a {
     break-after: avoid;
   }
 
-  .site-footer {
-    padding-top: 1rem;
-    padding-bottom: 0;
-  }
 
-  .site-footer::after {
-    content: "haikalfitri.github.io/Portfolio";
-  }
 }

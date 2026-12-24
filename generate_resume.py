@@ -141,7 +141,7 @@ def build_story(styles):
     )
     story.append(
         Paragraph(
-            "Kajang, Selangor &nbsp;|&nbsp; "
+            "Kajang, Malaysia (willing to relocate) &nbsp;|&nbsp; "
             '<a href="https://haikalfitri.github.io/Portfolio/" color="#3282b8">haikalfitri.github.io/Portfolio</a>',
             styles["contact"],
         )
@@ -152,10 +152,10 @@ def build_story(styles):
     story.append(Paragraph("PROFILE", styles["section"]))
     story.append(
         Paragraph(
-            "Infrastructure and IT operations engineer supporting about 150 users across an HQ and eight sites: "
-            "networking, virtualisation, Microsoft 365, endpoint security and OT/SCADA support, working to "
-            "ISO/IEC 27001:2022 and CIS Benchmarks. Builds PowerShell and Python tooling to automate onboarding, "
-            "auditing and monitoring. Moved into infrastructure in 2025 after a year as an analyst at PETRONAS.",
+            "Digital infrastructure engineer supporting about 150 users at an HQ and eight sites. Looks after the network, "
+            "Proxmox servers, Microsoft 365, endpoint security and the systems the plants run on, such as SCADA and the "
+            "weighbridge. Works to ISO/IEC 27001:2022 and CIS Benchmarks and automates routine IT work with PowerShell "
+            "and Python. Before this, a year as a Business / System Analyst at PETRONAS.",
             styles["body"],
         )
     )
@@ -168,27 +168,24 @@ def build_story(styles):
     story.append(
         bullets(
             [
-                "Provide IT support from laptop faults and software issues to the Proxmox servers and backups; manage IT vendors.",
+                "Support about 150 users across HQ and eight sites, from laptop faults and software issues to Proxmox servers and backups; manage IT vendors.",
                 "Manage the weighbridge system at the Ladang Tanah Merah waste-to-energy plant to avoid operational downtime.",
                 "Maintain HPE and Aruba switching, VLAN segmentation and network documentation across HQ and remote "
                 "sites, and configure Palo Alto (PAN-OS) firewall rules.",
-                "Led the company-wide Splashtop remote access deployment, enrolling around 70 endpoints.",
-                "Support OT/SCADA vulnerability assessments, and drafted a Windows Update control guideline for "
-                "OT workstations.",
+                "Led the Splashtop remote access rollout to around 90 endpoints, covering almost all of HQ and the sites.",
+                "Support OT/SCADA vulnerability assessments, and investigate incidents to find the root cause.",
                 "Deployed ISO/IEC 27001:2022-aligned Intune and Defender for Endpoint policies with the implementation "
-                "vendor, including USB storage allow-listing and UAT with about 30 users.",
+                "vendor; helped build them, ran UAT and resolve enrolment issues.",
                 "Oversee the Intune enrolment project across HQ and the sites.",
-                "Wrote a 137-control PowerShell audit script that maps Windows 11 hardening checks to CIS Benchmarks "
-                "and ISO 27001:2022.",
-                "Led incident response and staff awareness for a social-engineering malware attempt and a "
-                "browser-notification scareware incident.",
+                "Wrote a 137-control PowerShell audit script that checks critical workstations, such as the weighbridge and "
+                "SCADA systems, against CIS Benchmarks and ISO 27001:2022.",
                 "Built a PowerShell suite for onboarding, cleanup and disk monitoring; automate workflows with Power Automate.",
                 "Building a Cloudflare web platform that takes about 20 paper and PDF forms, the asset inventory and a "
                 "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
-                "Built AI skills (Claude) that draft incident reports, security alerts, downtime notices and meeting minutes "
-                "from short notes, using authorised tools only; estimated 80% fewer man-hours on these documents.",
+                "Built AI skills that turn notes into incident reports, security alerts, downtime notices and meeting minutes, "
+                "and skills that help other staff work faster; estimated 80% fewer man-hours on these documents.",
                 "Administer Microsoft 365, Entra ID and SharePoint: identity, Conditional Access, licensing and workspaces.",
-                "Automating overseas access: staff who travel apply and can sign in from abroad for their trip dates only.",
+                "Automated overseas access: staff who travel apply and can sign in from abroad for their trip dates only.",
                 "Evaluate vendor proposals for site security and monitoring systems, weighing capex against "
                 "managed-service options and flagging SLA and exit-clause risks.",
             ],
@@ -253,7 +250,7 @@ def build_story(styles):
         ),
         (
             "Microsoft Platform",
-            "Microsoft 365 Admin, Entra ID, Conditional Access, Intune, Defender for Endpoint, Active Directory, "
+            "Microsoft 365 Admin, Entra ID, Conditional Access, Intune, Defender for Endpoint, "
             "SharePoint, Power Automate, Microsoft Graph",
         ),
         (
@@ -262,7 +259,7 @@ def build_story(styles):
         ),
         (
             "Automation and Data",
-            "PowerShell, Python, Claude (AI skills), SQL, Git, Power BI, Excel, HTML / CSS / JavaScript",
+            "PowerShell, Python, SQL, Git, Power BI, Excel, HTML / CSS / JavaScript",
         ),
     ]
     skills_block = [Paragraph("TECHNICAL SKILLS", styles["section"])]
@@ -291,13 +288,12 @@ def build_story(styles):
     )
 
     # Certifications
-    story.append(Paragraph("CERTIFICATIONS AND TRAINING", styles["section"]))
+    story.append(Paragraph("CERTIFICATIONS", styles["section"]))
     story.append(
         bullets(
             [
                 "2024 &middot; PETRONAS Lean Six Sigma Yellow Belt.",
                 "2024 &middot; PETRONAS Citizen Analytics Certificate.",
-                "AWS Landing Zone workshop (two days) — Organizations, Control Tower, SCPs, IAM Identity Center.",
             ],
             styles["bullet"],
         )

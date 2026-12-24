@@ -49,11 +49,11 @@
 
             <div class="profile-body">
                 <h1 id="name">Haikal Fitri</h1>
-                <p class="role">Engineer, Digital Infrastructure Support at Cypark, a renewable-energy company</p>
-                <p class="meta">Kajang, near Kuala Lumpur, Malaysia · Open to infrastructure, systems and security roles</p>
+                <p class="role">Digital Infrastructure Support at Cypark</p>
+                <p class="meta">Kajang, Malaysia (willing to relocate) · Open to infrastructure, systems and security roles</p>
                 <p class="print-contact">haikalfitri.hassim@gmail.com · +60 111 449 1024 · linkedin.com/in/muhdhaikalfitri · github.com/haikalfitri · haikalfitri.github.io/Portfolio</p>
 
-                <p class="lead">I look after IT infrastructure end to end for about 150 users across an HQ and eight sites: networks, Proxmox virtualisation, Microsoft 365 and endpoint security.</p>
+                <p class="lead">I keep IT running for about 150 users at Cypark's HQ and eight sites: the network, servers, Microsoft 365 and endpoint&nbsp;security.</p>
 
                 <div class="actions">
                     <a class="button" href="assets/Haikal-Fitri-Resume.pdf" download>
@@ -77,13 +77,63 @@
             <nav class="contents" aria-labelledby="contents-title">
                 <h2 class="contents-title" id="contents-title">Contents</h2>
                 <ul class="contents-list">
-                    <li><a href="#work">Selected work</a></li>
                     <li><a href="#experience">Experience</a></li>
+                    <li><a href="#work">Selected work</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#credentials">Education and certifications</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+
+            <div class="entries">
+                <article class="entry row">
+                    <div>
+                        <h3>Engineer, Digital Infrastructure Support</h3>
+                        <p class="org">Cypark Sdn Bhd · Renewable energy, Malaysia</p>
+                        <ul class="bullets">
+                            <li>Support about 150 users across HQ and eight sites, from laptop faults and software issues to the Proxmox servers and backups, and manage the IT&nbsp;vendors.</li>
+                            <li>Maintain HPE and Aruba switching and VLANs, and configure Palo Alto firewall&nbsp;rules.</li>
+                            <li>Manage the weighbridge system at the Ladang Tanah Merah waste-to-energy plant, so the plant's operations run without&nbsp;downtime.</li>
+                            <li>Administer Microsoft 365, Entra ID, Conditional Access, Intune and SharePoint, and deployed ISO/IEC 27001:2022-aligned endpoint controls with Defender for Endpoint.</li>
+                            <li>Oversee the Intune enrolment project across HQ and the sites.</li>
+                            <li>Automated overseas access requests: staff who travel apply, and Conditional Access lets them sign in from abroad for their travel dates&nbsp;only.</li>
+                            <li>Support OT/SCADA security assessments, and investigate security and infrastructure incidents to their root&nbsp;cause.</li>
+                            <li>Automate onboarding, audits and monitoring with PowerShell, Python, Power Automate and Microsoft Graph, and build AI skills that save time for IT and other&nbsp;staff.</li>
+                            <li>Building a web platform on Cloudflare that takes about 20 paper and PDF forms, the asset inventory and a new ticket system online, with Microsoft 365&nbsp;sign-in.</li>
+                        </ul>
+                        <p class="entry-note">All eleven case studies in <a href="#work">Selected work</a> come from this role.</p>
+                    </div>
+                    <p class="row-label">2025 – Present</p>
+                </article>
+
+                <article class="entry row">
+                    <div>
+                        <h3>Business / System Analyst (GEES)</h3>
+                        <p class="org">PETRONAS Carigali Sdn Bhd · Exploration and production arm of PETRONAS</p>
+                        <ul class="bullets">
+                            <li>Analysed and reported on process flows for a Lean Six Sigma fuel-recoupment project, contributing to a 70% reduction in lead time and about 4,000 man-hours saved.</li>
+                            <li>Managed reporting for the Vessel Tracking System (VTS), contributing to a 25% lead-time improvement and about 71,280 man-hours saved.</li>
+                            <li>Led data integration for the Marine Intelligence System (MARSIS) to unify logistics data sources.</li>
+                            <li>Took part in user acceptance testing (UAT) of digital logistics tools before production rollout.</li>
+                        </ul>
+                    </div>
+                    <p class="row-label">Jul 2023 – Jul 2024</p>
+                </article>
+
+                <article class="entry row">
+                    <div>
+                        <h3>Web Developer Intern</h3>
+                        <p class="org">UiTM Technoventure</p>
+                        <p class="entry-text">Built web pages and forms with HTML, CSS and PHP, and managed the MySQL database for an internal web application.</p>
+                    </div>
+                    <p class="row-label">Sep 2022 – Jan 2023 <span class="row-label-note">5 months</span></p>
+                </article>
+            </div>
         </section>
 
         <!-- Selected work -->
@@ -92,7 +142,7 @@
                 <h2 id="work-title">Selected work</h2>
                 <button class="text-button" id="toggle-all" type="button" hidden><span class="toggle-label">Open all</span><span class="visually-hidden"> case studies</span></button>
             </div>
-            <p class="section-intro">Twelve case studies from my current role.</p>
+            <p class="section-intro">Eleven case studies from my role at Cypark.</p>
 
             <!-- Group: Infrastructure and networks -->
             <div class="group row">
@@ -101,7 +151,7 @@
 
                     <details class="case" id="network-segmentation">
                         <summary>
-                            <h4 class="case-title">Multi-site Network &amp; IT/OT Segmentation</h4>
+                            <h4 class="case-title">Multi-site Network &amp; IT/OT&nbsp;Segmentation</h4>
                             <span class="case-sum">Switching, VLANs and firewall rules across HQ and remote sites, with control-system networks kept separate from corporate IT.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
@@ -110,7 +160,7 @@
                                 <div><dt>Context</dt><dd>A multi-site network (HQ plus remote sites) where operational-technology (SCADA) networks run alongside corporate IT.</dd></div>
                                 <div><dt>Problem</dt><dd>Mixed IT/OT environments need reliable connectivity and clear segmentation, so a problem on the corporate side can't reach control systems.</dd></div>
                                 <div><dt>My role</dt><dd>Maintain HPE and Aruba switches, access points, IP phones and firewalls across sites, and support the vulnerability-assessment and risk-analysis work on the OT side.</dd></div>
-                                <div><dt>Approach</dt><dd>Run preventive maintenance on the switching, trace and document patch-panel ports, and keep the VLAN and equipment workbook accurate. Configure Palo Alto (PAN-OS) rules with service and FQDN objects and deliberate policy placement, then verify them in the logs. Drafted a Windows Update control guideline for OT workstations.</dd></div>
+                                <div><dt>Approach</dt><dd>Run preventive maintenance on the switching, trace and document patch-panel ports, and keep the VLAN and equipment workbook accurate. Configure Palo Alto (PAN-OS) rules with service and FQDN objects and deliberate policy placement, then verify them in the logs.</dd></div>
                                 <div><dt>Outcome</dt><dd>Stable multi-site connectivity, with assessment findings turned into a prioritised list of gaps and mitigations. The cleaned-up workbook also became the specification for seven inventory dashboards, from port utilisation to asset lifecycle.</dd></div>
                                 <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>HPE / Aruba</li><li>VLANs</li><li>Palo Alto PAN-OS</li><li>SCADA / OT</li><li>Network Documentation</li></ul></dd></div>
                             </dl>
@@ -138,15 +188,15 @@
                     <details class="case" id="remote-access">
                         <summary>
                             <h4 class="case-title">Company-Wide Remote Access Deployment</h4>
-                            <span class="case-sum">Splashtop rolled out to around 70 endpoints, so routine support no longer needs a site visit.</span>
+                            <span class="case-sum">Splashtop rolled out to almost every endpoint at HQ and the sites, so routine support no longer needs a site&nbsp;visit.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
                             <dl class="fields">
                                 <div><dt>Problem</dt><dd>With no standard remote-support tool, routine IT support at the remote sites meant travelling there.</dd></div>
-                                <div><dt>My role</dt><dd>Ran the rollout: tool selection, access-policy design, endpoint enrolment and staff training.</dd></div>
-                                <div><dt>Approach</dt><dd>Defined role-based access policies, enrolled endpoints in waves to avoid disruption, enforced MFA and session logging, and ran short training sessions for each department.</dd></div>
-                                <div><dt>Outcome</dt><dd>Around 70 endpoints enrolled. Routine issues are now fixed remotely instead of with a site visit.</dd></div>
+                                <div><dt>My role</dt><dd>Ran the rollout: tool selection, access-policy design and endpoint enrolment.</dd></div>
+                                <div><dt>Approach</dt><dd>Defined role-based access policies, enrolled endpoints in waves to avoid disruption, and enforced MFA and session logging.</dd></div>
+                                <div><dt>Outcome</dt><dd>Around 90 endpoints enrolled, covering almost all of HQ and the sites. Routine issues are now fixed remotely instead of with a site visit.</dd></div>
                                 <div><dt>Lessons</dt><dd>Enrolling in phases kept support available throughout the rollout, and mapping access to roles up front avoided over-permissioning later.</dd></div>
                                 <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Splashtop</li><li>Remote Access</li><li>Endpoint Management</li><li>IT Ops</li></ul></dd></div>
                             </dl>
@@ -163,14 +213,14 @@
 
                     <details class="case" id="hardening-audit">
                         <summary>
-                            <h4 class="case-title">Windows 11 Hardening Audit</h4>
-                            <span class="case-sum">A 137-control PowerShell audit that checks a workstation against CIS Benchmarks and ISO/IEC 27001:2022.</span>
+                            <h4 class="case-title">Hardening Audit for Critical Workstations</h4>
+                            <span class="case-sum">A 137-control PowerShell audit of the Windows 11 workstations that operations depend on, such as the weighbridge and SCADA systems, against CIS Benchmarks and ISO/IEC&nbsp;27001:2022.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
                             <dl class="fields">
-                                <div><dt>Context</dt><dd>A host-hardening assessment of a Windows 11 Pro workstation against an internal checklist mapped to CIS Benchmarks and ISO/IEC 27001:2022.</dd></div>
-                                <div><dt>Problem</dt><dd>Checking well over a hundred controls by hand is slow, hard to repeat and easy to get wrong.</dd></div>
+                                <div><dt>Context</dt><dd>A hardening assessment of the Windows 11 workstations that run critical operations, such as the weighbridge and SCADA systems, against an internal checklist mapped to CIS Benchmarks and ISO/IEC 27001:2022.</dd></div>
+                                <div><dt>Problem</dt><dd>These machines can't be left weak or taken down for long, and checking well over a hundred controls by hand is slow, hard to repeat and easy to get wrong.</dd></div>
                                 <div><dt>My role</dt><dd>Wrote the audit script, ran the assessment and delivered the findings.</dd></div>
                                 <div><dt>Approach</dt><dd>A PowerShell script evaluates each of the 137 controls and writes Pass, Fail or Manual to CSV. The results fed an HTML findings report and the completed PDF and Word checklists.</dd></div>
                                 <div><dt>Outcome</dt><dd>A repeatable audit: one script run plus a short list of manual checks, in place of a long checklist worked by hand. It also confirmed that lasting enforcement for cloud-managed devices belongs in Intune.</dd></div>
@@ -183,15 +233,15 @@
                     <details class="case" id="intune-defender">
                         <summary>
                             <h4 class="case-title">Endpoint Compliance with Intune &amp; Defender</h4>
-                            <span class="case-sum">USB storage allow-listing, a screen-lock policy pilot and a rollout test with about 30 users on managed Windows devices. Now overseeing Intune enrolment across HQ and the&nbsp;sites.</span>
+                            <span class="case-sum">Intune and Defender for Endpoint policies for managed Windows devices, piloted with users before rollout. Now overseeing Intune enrolment across HQ and the&nbsp;sites.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
                             <dl class="fields">
                                 <div><dt>Context</dt><dd>Endpoint controls for ISO/IEC 27001 alignment on a Microsoft 365 estate managed with Intune and Defender for Endpoint.</dd></div>
                                 <div><dt>Problem</dt><dd>Removable media and unattended screens needed enforced, auditable controls, and the managed-device setup had to be proven with real users before a wider rollout.</dd></div>
-                                <div><dt>My role</dt><dd>Deployed the policies with the implementation vendor and ran user acceptance testing.</dd></div>
-                                <div><dt>Approach</dt><dd>Rolled a screensaver policy out to a pilot group first, allow-listed approved USB storage through Group Policy and Intune to meet the removable-media control, and ran UAT for Intune and Defender for Endpoint.</dd></div>
+                                <div><dt>My role</dt><dd>Deployed the policies with the implementation vendor, helped build them, ran user acceptance testing and resolve enrolment&nbsp;issues.</dd></div>
+                                <div><dt>Approach</dt><dd>Each policy goes to a pilot group before everyone. The key controls are approved USB storage only and an automatic screen lock, enforced through Intune and Group Policy, with Defender for Endpoint tested in&nbsp;UAT.</dd></div>
                                 <div><dt>Outcome</dt><dd>Pilot policies in place and UAT completed, with each policy tied to a named ISO 27001 control.</dd></div>
                                 <div><dt>Lessons</dt><dd>The pilot group surfaced the exceptions, the devices and people who needed a different rule, before the policy reached everyone.</dd></div>
                                 <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Intune</li><li>Defender for Endpoint</li><li>Group Policy</li><li>ISO/IEC 27001</li><li>UAT</li></ul></dd></div>
@@ -201,18 +251,18 @@
 
                     <details class="case" id="incident-response">
                         <summary>
-                            <h4 class="case-title">Security Incident Response &amp; Staff Awareness</h4>
-                            <span class="case-sum">Handled a social-engineering malware attempt and a scareware incident, then turned both into staff awareness.</span>
+                            <h4 class="case-title">Security &amp; Infrastructure Incident Response</h4>
+                            <span class="case-sum">Investigating security and infrastructure incidents to their root cause, fixing them and warning staff when an attack could reach&nbsp;them.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
                             <dl class="fields">
-                                <div><dt>Context</dt><dd>Two user-facing security events: a suspicious file sent over a messaging app by someone posing as a contractor, and fake antivirus pop-ups delivered through browser notifications.</dd></div>
-                                <div><dt>Problem</dt><dd>Both depend on a person clicking. Fixing one device isn't enough if the rest of the staff can't recognise the next attempt.</dd></div>
-                                <div><dt>My role</dt><dd>Led the response to the social-engineering attempt and remediated the scareware incident.</dd></div>
-                                <div><dt>Approach</dt><dd>For the malware attempt: confirmed it was contained, classified it as a medium-severity near miss and wrote a formal incident report aligned to ISO/IEC 27001:2022. For the scareware: blocked the malicious domain in the browser, verified Defender and ran a full scan. Each was followed by a plain-language awareness message to staff, including an infographic.</dd></div>
-                                <div><dt>Outcome</dt><dd>The malware attempt was contained as a near miss, the scareware was removed, and staff received clear guidance on spotting both.</dd></div>
-                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Incident Response</li><li>ISO/IEC 27001:2022</li><li>Microsoft Defender</li><li>Security Awareness</li></ul></dd></div>
+                                <div><dt>Context</dt><dd>Security events such as phishing and malware attempts, and infrastructure faults that stop people working, across HQ and the&nbsp;sites.</dd></div>
+                                <div><dt>Problem</dt><dd>An incident fixed without knowing its cause tends to come back, and an attack that relies on one person clicking will reach other staff&nbsp;too.</dd></div>
+                                <div><dt>My role</dt><dd>Handle the incidents myself: investigate, find the root cause and see the fix&nbsp;through.</dd></div>
+                                <div><dt>Approach</dt><dd>Contain first, then work through the logs, devices and accounts involved to find the cause. Fix it, check the fix holds, and write up security incidents in a report aligned to ISO/IEC 27001:2022. When the same attempt could reach others, staff get a plain-language&nbsp;warning.</dd></div>
+                                <div><dt>Outcome</dt><dd>Incidents are closed with a known cause and a written record, and staff hear about attacks aimed at&nbsp;them.</dd></div>
+                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Incident Response</li><li>Root Cause Analysis</li><li>ISO/IEC 27001:2022</li><li>Microsoft Defender</li><li>Security Awareness</li></ul></dd></div>
                             </dl>
                         </div>
                     </details>
@@ -246,7 +296,7 @@
                     <details class="case" id="m365-sharepoint">
                         <summary>
                             <h4 class="case-title">Microsoft 365 &amp; SharePoint Administration</h4>
-                            <span class="case-sum">Identity, sign-in security, licensing and least-privilege access for the whole organisation, with the repetitive parts&nbsp;scripted.</span>
+                            <span class="case-sum">Identity, sign-in security, licensing and least-privilege access for the whole organisation, including automated overseas&nbsp;access.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -254,28 +304,11 @@
                                 <div><dt>Context</dt><dd>Day-to-day identity and collaboration administration for the whole organisation on Microsoft 365 and Entra ID.</dd></div>
                                 <div><dt>Problem</dt><dd>Access, licensing and permissions had to stay correct and least-privilege as staff joined, moved between roles and left.</dd></div>
                                 <div><dt>My role</dt><dd>Handle user provisioning, Conditional Access, group and role-based access design, licensing and SharePoint&nbsp;permissions.</dd></div>
-                                <div><dt>Approach</dt><dd>Standardised joiner/mover/leaver handling, moved permissions to role-based groups, and review licensing regularly for cost and compliance. Pulled and de-duplicated department data from the tenant with Microsoft Graph PowerShell, and built a Power Automate flow that sends weekly new-joiner reminders.</dd></div>
-                                <div><dt>Outcome</dt><dd>Access is granted through groups rather than one user at a time, and licensing is reviewed against actual need.</dd></div>
-                                <div><dt>In progress</dt><dd>A SharePoint storage-governance proposal covering offboarding, versioning, archiving and site creation: housekeeping first, before buying more storage.</dd></div>
-                                <div><dt>Next</dt><dd>Automating overseas access. Conditional Access blocks sign-ins from outside Malaysia. Staff travelling abroad will apply, and access will be granted for their travel dates and removed when the trip ends, both&nbsp;automatically.</dd></div>
-                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Microsoft 365</li><li>Entra ID</li><li>Conditional Access</li><li>SharePoint</li><li>Microsoft Graph</li><li>Power Automate</li></ul></dd></div>
-                            </dl>
-                        </div>
-                    </details>
-
-                    <details class="case" id="it-help-center">
-                        <summary>
-                            <h4 class="case-title">IT Help Center on SharePoint</h4>
-                            <span class="case-sum">One self-service hub for guides, FAQs, IT requests and announcements, open to all employees.</span>
-                            <span class="chevron" aria-hidden="true"></span>
-                        </summary>
-                        <div class="case-body">
-                            <dl class="fields">
-                                <div><dt>Problem</dt><dd>Employees had no central place for IT guides, so the same questions kept reaching the IT team through scattered channels.</dd></div>
-                                <div><dt>My role</dt><dd>Designed, built and maintain the Help Center: structure, content and the request workflow.</dd></div>
-                                <div><dt>Approach</dt><dd>Organised a knowledge base of guides and FAQs by category, added an IT request form and an announcements area, and laid out the site so staff can self-serve before raising a ticket.</dd></div>
-                                <div><dt>Outcome</dt><dd>One place for guides, FAQs and requests, built to cut repeat questions to IT.</dd></div>
-                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>SharePoint</li><li>Microsoft 365</li><li>Knowledge Base</li><li>IT Request Form</li><li>Self-Service</li></ul></dd></div>
+                                <div><dt>Approach</dt><dd>Standardised joiner/mover/leaver handling, moved permissions to role-based groups, and review licensing regularly for cost and compliance.</dd></div>
+                                <div><dt>Outcome</dt><dd>Access follows each person's role, so joiners, movers and leavers are handled the same way every time, and licences go only to people who need&nbsp;them.</dd></div>
+                                <div><dt>Overseas access</dt><dd>Automated. Conditional Access blocks sign-ins from outside Malaysia. Staff who travel apply, and access is granted for their travel dates and removed when the trip&nbsp;ends.</dd></div>
+                                <div><dt>Storage</dt><dd>Completed a SharePoint storage-governance plan covering offboarding, versioning, archiving and site creation, so housekeeping comes before buying more&nbsp;storage.</dd></div>
+                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Microsoft 365</li><li>Entra ID</li><li>Conditional Access</li><li>SharePoint</li><li>Access Management</li><li>Licensing</li></ul></dd></div>
                             </dl>
                         </div>
                     </details>
@@ -283,7 +316,7 @@
                     <details class="case" id="device-lifecycle">
                         <summary>
                             <h4 class="case-title">Endpoint &amp; Device Lifecycle</h4>
-                            <span class="case-sum">Provisioning, onboarding and asset tracking for the device fleet, plus a portable diagnostic tool I built for first-pass troubleshooting.</span>
+                            <span class="case-sum">Provisioning, onboarding and asset tracking for the device fleet, with one inventory from setup to&nbsp;retirement.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
@@ -291,10 +324,8 @@
                                 <div><dt>Problem</dt><dd>Inconsistent onboarding and ad-hoc asset tracking risked setup delays, downtime and unaccounted-for equipment.</dd></div>
                                 <div><dt>My role</dt><dd>Handle provisioning, onboarding, the asset inventory and hardware and software troubleshooting.</dd></div>
                                 <div><dt>Approach</dt><dd>Standardised the onboarding checklist and device build, kept a single asset inventory as the source of truth, and triage issues to keep downtime short.</dd></div>
-                                <div><dt>Tooling</dt><dd>PC Health &amp; Crash Analyzer, a personal project: a Python/tkinter tool compiled to a single .exe with PyInstaller so it runs from USB. It reads hardware specs and Event Logs, detects blue screens and hanging apps, checks Windows Update and BitLocker status, and exports the result to CSV or PDF.</dd></div>
                                 <div><dt>Outcome</dt><dd>A standard onboarding checklist and device build, and one inventory covering the fleet from provisioning to retirement.</dd></div>
-                                <div><dt>In progress</dt><dd>A digital laptop surrender-and-undertaking form with Microsoft 365 sign-in, a SharePoint list for IT verification and a serial-number check against the asset inventory.</dd></div>
-                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Endpoint Management</li><li>IT Support</li><li>Device Provisioning</li><li>Asset Inventory</li><li>Python</li></ul></dd></div>
+                                <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Endpoint Management</li><li>IT Support</li><li>Device Provisioning</li><li>Asset Inventory</li></ul></dd></div>
                             </dl>
                         </div>
                     </details>
@@ -308,7 +339,7 @@
                         <div class="case-body">
                             <dl class="fields">
                                 <div><dt>Problem</dt><dd>About 20 company processes still ran on paper or PDF forms, and IT had no ticketing system, so requests were slow to approve and hard to track.</dd></div>
-                                <div><dt>My role</dt><dd>Design the workflows and build the system with a colleague's guidance. Each flow is reviewed and approved by my manager and head of department before it goes in.</dd></div>
+                                <div><dt>My role</dt><dd>Design the workflows and build the system with guidance from a&nbsp;mentor. Each flow is reviewed and approved by my manager and head of department before it goes in.</dd></div>
                                 <div><dt>Approach</dt><dd>A web system hosted on Cloudflare. Staff sign in with their Microsoft 365 accounts (single sign-on), and the Microsoft Graph API fills each form with their user and organisation data. Approvers get an email that takes them to the web app to approve. The hardware inventory is digitised too and linked to the forms, so asset records feed the requests automatically.</dd></div>
                                 <div><dt>Status</dt><dd>Being built for about 100 users. Azure will pull user and device data from Entra&nbsp;ID. A demo of about 20 forms and the ticket system has been shown to management and team&nbsp;members.</dd></div>
                                 <div><dt>Try it</dt><dd>The real system is internal, so I rebuilt it in public with fictional data: <a href="https://it-hub-ms.netlify.app/?tour=start" data-print="it-hub-ms.netlify.app">IT Hub live demo</a> (60-second guided tour) and <a href="https://github.com/haikalfitri/it-hub" data-print="github.com/haikalfitri/it-hub">source on GitHub</a>.</dd></div>
@@ -321,13 +352,13 @@
                     <details class="case" id="ai-it-operations">
                         <summary>
                             <h4 class="case-title">AI-Assisted IT Operations</h4>
-                            <span class="case-sum">Reusable AI skills that turn short notes into finished IT documents in the company's own templates.</span>
+                            <span class="case-sum">Reusable AI skills that turn notes into finished IT documents in the company's templates, and skills that help other staff work&nbsp;faster.</span>
                             <span class="chevron" aria-hidden="true"></span>
                         </summary>
                         <div class="case-body">
                             <dl class="fields">
                                 <div><dt>Problem</dt><dd>Incident reports, security awareness alerts, service-downtime notices, troubleshooting reports and meeting minutes were drafted by hand each time, which took hours and left formats inconsistent.</dd></div>
-                                <div><dt>My role</dt><dd>Built the skills myself. Some started from colleagues' or open-source skills, which I reworked to fit our templates and process.</dd></div>
+                                <div><dt>My role</dt><dd>Built the skills myself, for the IT team and for staff in other departments. Some started from colleagues' or open-source skills, which I reworked to fit our templates and process.</dd></div>
                                 <div><dt>Approach</dt><dd>Each skill takes the key facts and produces the finished document in the right template. I use only company-authorised AI tools, keep confidential data out of prompts, and review every output before it is sent.</dd></div>
                                 <div><dt>Outcome</dt><dd>By my estimate, about 80% fewer man-hours on these documents, with a consistent format every time.</dd></div>
                                 <div><dt>Skills and tools</dt><dd><ul class="inline-list"><li>Claude</li><li>AI Skills</li><li>Prompt Design</li><li>Document Automation</li></ul></dd></div>
@@ -342,62 +373,12 @@
             <div class="group row earlier">
                 <h3 class="group-title">Earlier work<span class="group-colon">:</span> <span class="group-note">Analytics, before infrastructure</span></h3>
                 <div class="earlier-body">
-                    <p>Two earlier data projects, each with a report and code. My analyst year at PETRONAS Carigali is under <a href="#experience">Experience</a>.</p>
+                    <p>Two earlier data projects, each with a report and&nbsp;code.</p>
                     <ul class="earlier-list">
                         <li><span class="earlier-name">Covid-19 Data Insights</span> <span class="earlier-links"><a href="assets/Covid-19 Insights.pdf" data-print="haikalfitri.github.io/Portfolio/assets/Covid-19%20Insights.pdf">Report (PDF)<span class="visually-hidden"> for Covid-19 Data Insights</span></a> <a href="https://github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations" data-print="github.com/haikalfitri/COVID-19-Data-Insights-Cases-Deaths-and-Vaccinations">Code on GitHub<span class="visually-hidden"> for Covid-19 Data Insights</span></a></span></li>
                         <li><span class="earlier-name">Twitter Sentiment Analysis of Open and Distance Learning (ODL)</span> <span class="earlier-links"><a href="assets/Sentiment Analysis - ODL.pdf" data-print="haikalfitri.github.io/Portfolio/assets/Sentiment%20Analysis%20-%20ODL.pdf">Report (PDF)<span class="visually-hidden"> for Twitter Sentiment Analysis of Open and Distance Learning</span></a> <a href="https://github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL" data-print="github.com/haikalfitri/Twitter-Sentiment-Analysis-ODL">Code on GitHub<span class="visually-hidden"> for Twitter Sentiment Analysis of Open and Distance Learning</span></a></span></li>
                     </ul>
                 </div>
-            </div>
-        </section>
-
-        <!-- Experience -->
-        <section id="experience" class="section" aria-labelledby="experience-title">
-            <h2 id="experience-title">Experience</h2>
-
-            <div class="entries">
-                <article class="entry row">
-                    <div>
-                        <h3>Engineer, Digital Infrastructure Support</h3>
-                        <p class="org">Cypark Sdn Bhd · Renewable energy, Malaysia</p>
-                        <ul class="bullets">
-                            <li>Support about 150 users across an HQ and eight sites: Proxmox virtualisation and backups, HPE and Aruba switching and VLANs, and Palo Alto firewall rules.</li>
-                            <li>Provide hands-on IT support, from laptop faults and software issues to the Proxmox servers, and manage the IT&nbsp;vendors.</li>
-                            <li>Manage the weighbridge system at the Ladang Tanah Merah waste-to-energy plant, so the plant's operations run without&nbsp;downtime.</li>
-                            <li>Administer Microsoft 365, Entra ID, Conditional Access, Intune and SharePoint, and deployed ISO/IEC 27001:2022-aligned endpoint controls with Defender for Endpoint.</li>
-                            <li>Oversee the Intune enrolment project across HQ and the sites.</li>
-                            <li>Automate onboarding, audits and monitoring with PowerShell, Python, Power Automate and Microsoft Graph, and build AI skills that draft routine IT documents.</li>
-                            <li>Automating overseas access requests: staff who travel apply, and Conditional Access lets them sign in from abroad for their travel dates&nbsp;only.</li>
-                            <li>Building a web platform on Cloudflare that takes about 20 paper and PDF forms, the asset inventory and a new ticket system online, with Microsoft 365&nbsp;sign-in.</li>
-                            <li>Support OT/SCADA security assessments, and lead incident response and staff awareness for user-facing security events.</li>
-                        </ul>
-                        <p class="entry-note">All twelve case studies in <a href="#work">Selected work</a> come from this role.</p>
-                    </div>
-                    <p class="row-label">2025 – Present</p>
-                </article>
-
-                <article class="entry row">
-                    <div>
-                        <h3>Business / System Analyst (GEES)</h3>
-                        <p class="org">PETRONAS Carigali Sdn Bhd · Exploration and production arm of PETRONAS</p>
-                        <ul class="bullets">
-                            <li>Analysed and reported on process flows for a Lean Six Sigma fuel-recoupment project, contributing to a 70% reduction in lead time and about 4,000 man-hours saved.</li>
-                            <li>Managed reporting for the Vessel Tracking System (VTS), contributing to a 25% lead-time improvement and about 71,280 man-hours saved.</li>
-                            <li>Led data integration for the Marine Intelligence System (MARSIS) to unify logistics data sources.</li>
-                            <li>Took part in user acceptance testing (UAT) of digital logistics tools before production rollout.</li>
-                        </ul>
-                    </div>
-                    <p class="row-label">Jul 2023 – Jul 2024</p>
-                </article>
-
-                <article class="entry row">
-                    <div>
-                        <h3>Web Developer Intern</h3>
-                        <p class="org">UiTM Technoventure</p>
-                        <p class="entry-text">Built web pages and forms with HTML, CSS and PHP, and managed the MySQL database for an internal web application.</p>
-                    </div>
-                    <p class="row-label">Sep 2022 – Jan 2023 <span class="row-label-note">5 months</span></p>
-                </article>
             </div>
         </section>
 
@@ -415,7 +396,7 @@
                 <div class="entry row">
                     <dt class="row-label row-label-strong">Microsoft platform</dt>
                     <dd><ul class="inline-list">
-                        <li>Microsoft 365 Admin</li><li>Entra ID</li><li>Conditional Access</li><li>Intune</li><li>Defender for Endpoint</li><li>Active Directory</li><li>SharePoint</li><li>Power Automate</li><li>Microsoft Graph</li>
+                        <li>Microsoft 365 Admin</li><li>Entra ID</li><li>Conditional Access</li><li>Intune</li><li>Defender for Endpoint</li><li>SharePoint</li><li>Power Automate</li><li>Microsoft Graph</li>
                     </ul></dd>
                 </div>
                 <div class="entry row">
@@ -427,7 +408,7 @@
                 <div class="entry row">
                     <dt class="row-label row-label-strong">Automation and data</dt>
                     <dd><ul class="inline-list">
-                        <li>PowerShell</li><li>Python</li><li>Claude (AI skills)</li><li>SQL</li><li>Git</li><li>Power BI</li><li>Excel</li><li>HTML / CSS / JavaScript</li>
+                        <li>PowerShell</li><li>Python</li><li>SQL</li><li>Git</li><li>Power BI</li><li>Excel</li><li>HTML / CSS / JavaScript</li>
                     </ul></dd>
                 </div>
             </dl>
@@ -457,7 +438,7 @@
                 </div>
             </div>
 
-            <h3 class="sub-title">Certifications and training</h3>
+            <h3 class="sub-title">Certifications</h3>
             <div class="entries">
                 <div class="entry row">
                     <p class="row-label">Earned 2024</p>
@@ -473,27 +454,13 @@
                         <p class="org">PETRONAS</p>
                     </div>
                 </div>
-                <div class="entry row">
-                    <p class="row-label">Training</p>
-                    <div>
-                        <p class="entry-title">AWS Landing Zone workshop</p>
-                        <p class="org">Two days · Organizations, Control Tower, SCPs, IAM Identity Center</p>
-                    </div>
-                </div>
-                <div class="entry row">
-                    <p class="row-label">In progress</p>
-                    <div>
-                        <p class="entry-title">AWS Certified Cloud Practitioner</p>
-                        <p class="org">Amazon Web Services</p>
-                    </div>
-                </div>
             </div>
         </section>
 
         <!-- Contact -->
         <section id="contact" class="section" aria-labelledby="contact-title">
             <h2 id="contact-title">Contact</h2>
-            <p class="section-intro">Open to infrastructure, systems and security roles. Email is the fastest way to reach me.</p>
+            <p class="section-intro">Open to infrastructure, systems and security roles.</p>
 
             <dl class="entries summary-list contact">
                 <div class="entry row">
@@ -522,16 +489,12 @@
                 </div>
                 <div class="entry row">
                     <dt class="row-label">Location</dt>
-                    <dd>Kajang, near Kuala Lumpur, Malaysia</dd>
+                    <dd>Kajang, Malaysia (willing to relocate)</dd>
                 </div>
             </dl>
         </section>
 
     </main>
-
-    <footer class="site-footer page">
-        <p>© 2026 Muhammad Haikal Fitri</p>
-    </footer>
 
     <script src="javascript/script.js"></script>
 </body>
