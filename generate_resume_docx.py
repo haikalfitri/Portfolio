@@ -125,7 +125,7 @@ def build(doc):
     )
     add_paragraph(
         doc,
-        "+60 111 449 1024  |  haikalfitri.hassim@gmail.com  |  linkedin.com/in/muhdhaikalfitri",
+        "+60 111 449 1024  |  haikalfitri.hassim@gmail.com  |  linkedin.com/in/muhdhaikalfitri  |  github.com/haikalfitri",
         size=9.5,
         color=MUTED,
         space_after=2,
@@ -162,10 +162,10 @@ def build(doc):
         "Led the Splashtop remote access rollout to around 90 endpoints, covering almost all of HQ and the sites.",
         "Support OT/SCADA vulnerability assessments, and investigate incidents to find the root cause.",
         "Deployed ISO/IEC 27001:2022-aligned Intune and Defender for Endpoint policies with the implementation "
-        "vendor; helped build them, ran UAT and resolve enrolment issues.",
-        "Oversee the Intune enrolment project across HQ and the sites.",
+        "vendor, helped build them and ran UAT.",
+        "Oversee the Intune enrolment project across HQ and the sites, and resolve enrolment issues.",
         "Wrote a 137-control PowerShell audit script that checks critical workstations, such as the weighbridge and "
-        "SCADA systems, against CIS Benchmarks and ISO 27001:2022.",
+        "SCADA systems, against CIS Benchmarks and ISO/IEC 27001:2022.",
         "Built a PowerShell suite for onboarding, cleanup and disk monitoring; automate workflows with Power Automate.",
         "Building a Cloudflare web platform that takes about 20 paper and PDF forms, the asset inventory and a "
         "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
@@ -185,7 +185,7 @@ def build(doc):
         "Managed reporting for the Vessel Tracking System (VTS), contributing to a 25% lead-time improvement "
         "and about 71,280 man-hours saved.",
         "Led data integration for the Marine Intelligence System (MARSIS) to unify logistics data sources.",
-        "Took part in User Acceptance Testing (UAT) of digital logistics tools before production rollout.",
+        "Took part in user acceptance testing (UAT) of digital logistics tools before production rollout.",
     ]:
         add_bullet_text(doc, item)
 
@@ -205,7 +205,7 @@ def build(doc):
     add_role(
         doc,
         "Malaysian Matriculation Programme",
-        "Kolej Matrikulasi Kelantan  ·  2018 – 2019  ·  CGPA 3.13",
+        "Kolej Matrikulasi Kelantan  ·  2018 – 2019  ·  Science Module II  ·  CGPA 3.13",
     )
 
     # Technical Skills
@@ -213,7 +213,7 @@ def build(doc):
     add_skill_line(
         doc,
         "Infrastructure",
-        "Proxmox, HPE / Aruba Switching, VLAN Design, Palo Alto PAN-OS, pfSense, Wireshark, "
+        "Proxmox VE / PBS, HPE / Aruba Switching, VLAN Design, Palo Alto PAN-OS, pfSense, Wireshark, "
         "Remote Access (Splashtop), SCADA / OT Networks, Cloudflare, AWS (introductory)",
     )
     add_skill_line(
@@ -233,12 +233,19 @@ def build(doc):
         "PowerShell, Python, SQL, Git, Power BI, Excel, HTML / CSS / JavaScript",
     )
 
-    # Personal Projects
-    add_section_heading(doc, "Personal Projects")
+    # Earlier data projects
+    add_section_heading(doc, "Earlier Data Projects")
     add_bullet(
         doc,
         [
-            ("Twitter Sentiment Analysis of Open Distance Learning (ODL)", {"size": 10, "bold": True}),
+            ("Covid-19 Data Insights", {"size": 10, "bold": True}),
+            (" — Power BI dashboard of cases, deaths and vaccinations.", {"size": 10}),
+        ],
+    )
+    add_bullet(
+        doc,
+        [
+            ("Twitter Sentiment Analysis of Open and Distance Learning (ODL)", {"size": 10, "bold": True}),
             (" — NLP, Pandas, RapidMiner, Power BI.", {"size": 10}),
         ],
     )

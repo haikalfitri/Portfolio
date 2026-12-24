@@ -135,7 +135,8 @@ def build_story(styles):
         Paragraph(
             "+60 111 449 1024 &nbsp;|&nbsp; "
             '<a href="mailto:haikalfitri.hassim@gmail.com" color="#3282b8">haikalfitri.hassim@gmail.com</a> &nbsp;|&nbsp; '
-            '<a href="https://www.linkedin.com/in/muhdhaikalfitri" color="#3282b8">linkedin.com/in/muhdhaikalfitri</a>',
+            '<a href="https://www.linkedin.com/in/muhdhaikalfitri" color="#3282b8">linkedin.com/in/muhdhaikalfitri</a> &nbsp;|&nbsp; '
+            '<a href="https://github.com/haikalfitri" color="#3282b8">github.com/haikalfitri</a>',
             styles["contact"],
         )
     )
@@ -175,10 +176,10 @@ def build_story(styles):
                 "Led the Splashtop remote access rollout to around 90 endpoints, covering almost all of HQ and the sites.",
                 "Support OT/SCADA vulnerability assessments, and investigate incidents to find the root cause.",
                 "Deployed ISO/IEC 27001:2022-aligned Intune and Defender for Endpoint policies with the implementation "
-                "vendor; helped build them, ran UAT and resolve enrolment issues.",
-                "Oversee the Intune enrolment project across HQ and the sites.",
+                "vendor, helped build them and ran UAT.",
+                "Oversee the Intune enrolment project across HQ and the sites, and resolve enrolment issues.",
                 "Wrote a 137-control PowerShell audit script that checks critical workstations, such as the weighbridge and "
-                "SCADA systems, against CIS Benchmarks and ISO 27001:2022.",
+                "SCADA systems, against CIS Benchmarks and ISO/IEC 27001:2022.",
                 "Built a PowerShell suite for onboarding, cleanup and disk monitoring; automate workflows with Power Automate.",
                 "Building a Cloudflare web platform that takes about 20 paper and PDF forms, the asset inventory and a "
                 "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
@@ -204,7 +205,7 @@ def build_story(styles):
                 "Managed reporting for the Vessel Tracking System (VTS), contributing to a 25% lead-time improvement "
                 "and about 71,280 man-hours saved.",
                 "Led data integration for the Marine Intelligence System (MARSIS) to unify logistics data sources.",
-                "Took part in User Acceptance Testing (UAT) of digital logistics tools before production rollout.",
+                "Took part in user acceptance testing (UAT) of digital logistics tools before production rollout.",
             ],
             styles["bullet"],
         )
@@ -234,7 +235,7 @@ def build_story(styles):
                 ),
                 Paragraph("Malaysian Matriculation Programme", styles["role"]),
                 Paragraph(
-                    "Kolej Matrikulasi Kelantan &nbsp;&middot;&nbsp; 2018 – 2019 &nbsp;&middot;&nbsp; CGPA 3.13",
+                    "Kolej Matrikulasi Kelantan &nbsp;&middot;&nbsp; 2018 – 2019 &nbsp;&middot;&nbsp; Science Module II &nbsp;&middot;&nbsp; CGPA 3.13",
                     styles["meta"],
                 ),
             ]
@@ -245,7 +246,7 @@ def build_story(styles):
     skills = [
         (
             "Infrastructure",
-            "Proxmox, HPE / Aruba Switching, VLAN Design, Palo Alto PAN-OS, pfSense, Wireshark, "
+            "Proxmox VE / PBS, HPE / Aruba Switching, VLAN Design, Palo Alto PAN-OS, pfSense, Wireshark, "
             "Remote Access (Splashtop), SCADA / OT Networks, Cloudflare, AWS (introductory)",
         ),
         (
@@ -274,11 +275,12 @@ def build_story(styles):
     story.append(KeepTogether(skills_block))
 
     # Personal Projects
-    story.append(Paragraph("PERSONAL PROJECTS", styles["section"]))
+    story.append(Paragraph("EARLIER DATA PROJECTS", styles["section"]))
     story.append(
         bullets(
             [
-                "<b>Twitter Sentiment Analysis of Open Distance Learning (ODL)</b> — NLP, Pandas, RapidMiner, Power BI.",
+                "<b>Covid-19 Data Insights</b> — Power BI dashboard of cases, deaths and vaccinations.",
+                "<b>Twitter Sentiment Analysis of Open and Distance Learning (ODL)</b> — NLP, Pandas, RapidMiner, Power BI.",
             ],
             styles["bullet"],
         )
