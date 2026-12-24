@@ -187,6 +187,7 @@ def build_story(styles):
                 "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
                 "Built AI skills (Claude) that draft incident reports, security alerts, downtime notices and meeting minutes "
                 "from short notes, using authorised tools only; estimated 80% fewer man-hours on these documents.",
+                "Roll out AI to other staff and show them how to use it effectively in their own work.",
                 "Administer Microsoft 365, Entra ID and SharePoint, including identity, licensing and collaboration workspaces.",
                 "Evaluate vendor proposals for site security and monitoring systems, weighing capex against "
                 "managed-service options and flagging SLA and exit-clause risks.",
