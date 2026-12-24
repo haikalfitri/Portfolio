@@ -238,17 +238,6 @@ def build(doc):
     add_bullet(
         doc,
         [
-            ("PC Health and Crash Analyzer", {"size": 10, "bold": True}),
-            (
-                " — Python/tkinter desktop tool packaged with PyInstaller for USB deployment; reads hardware specs "
-                "and Event Logs, detects BSODs and hanging apps, checks Windows Update and BitLocker, and exports CSV/PDF.",
-                {"size": 10},
-            ),
-        ],
-    )
-    add_bullet(
-        doc,
-        [
             ("Twitter Sentiment Analysis of Open Distance Learning (ODL)", {"size": 10, "bold": True}),
             (" — NLP, Pandas, RapidMiner, Power BI.", {"size": 10}),
         ],

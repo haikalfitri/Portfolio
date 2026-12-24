@@ -278,9 +278,6 @@ def build_story(styles):
     story.append(
         bullets(
             [
-                "<b>PC Health and Crash Analyzer</b> — Python/tkinter desktop tool packaged with PyInstaller for USB "
-                "deployment; reads hardware specs and Event Logs, detects BSODs and hanging apps, checks Windows Update "
-                "and BitLocker, and exports CSV/PDF.",
                 "<b>Twitter Sentiment Analysis of Open Distance Learning (ODL)</b> — NLP, Pandas, RapidMiner, Power BI.",
             ],
             styles["bullet"],
