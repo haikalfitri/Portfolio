@@ -163,14 +163,15 @@ def build(doc):
         "OT workstations.",
         "Deployed ISO/IEC 27001:2022-aligned Intune and Defender for Endpoint policies with the implementation "
         "vendor, including USB storage allow-listing and UAT with about 30 users.",
+        "Oversee the Intune enrolment project across HQ and the sites.",
         "Wrote a 137-control PowerShell audit script that maps Windows 11 hardening checks to CIS Benchmarks "
         "and ISO 27001:2022.",
         "Led incident response and staff awareness for a social-engineering malware attempt and a "
         "browser-notification scareware incident.",
         "Built a PowerShell automation suite for onboarding, server cleanup and disk monitoring.",
         "Automate IT workflows with Power Automate and Microsoft Graph.",
-        "Building a web platform hosted on AWS that replaces about 20 paper forms and adds a ticket system, "
-        "with Microsoft 365 single sign-on, Microsoft Graph data retrieval and email approvals; in demo for about 100 users.",
+        "Building a Cloudflare web platform that takes about 20 paper and PDF forms, the asset inventory and a "
+        "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
         "Built AI skills (Claude) that draft incident reports, security alerts, downtime notices and meeting minutes "
         "from short notes, using authorised tools only; estimated 80% fewer man-hours on these documents.",
         "Administer Microsoft 365, Entra ID and SharePoint, including identity, licensing and collaboration workspaces.",
@@ -215,7 +216,7 @@ def build(doc):
         doc,
         "Infrastructure",
         "Proxmox, HPE / Aruba Switching, VLAN Design, Palo Alto PAN-OS, pfSense, Wireshark, "
-        "Remote Access (Splashtop), SCADA / OT Networks, AWS (introductory)",
+        "Remote Access (Splashtop), SCADA / OT Networks, Cloudflare, AWS (introductory)",
     )
     add_skill_line(
         doc,
