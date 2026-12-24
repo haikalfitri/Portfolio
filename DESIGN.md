@@ -3,29 +3,17 @@ name: Haikal Fitri Portfolio
 description: A one-page résumé profile in navy ink and one link blue, set in labelled rows with 1px rules.
 colors:
   ink: "#141c31"
-  ink-dark: "#eef1f7"
   button-hover: "#26314f"
-  button-hover-dark: "#c9d3e8"
   link: "#1f4cc4"
-  link-dark: "#9fbaff"
   link-hover: "#153a9c"
-  link-hover-dark: "#c6d6ff"
   selection: "#d7e1ff"
-  selection-dark: "#2d4a8f"
   bg: "#ffffff"
-  bg-dark: "#141c31"
   ink-2: "#384056"
-  ink-2-dark: "#c9cfdc"
   muted: "#596075"
-  muted-dark: "#a2aabd"
   rule: "#dde1ea"
-  rule-dark: "#2c3651"
   rule-strong: "#a9b0c0"
-  rule-strong-dark: "#56617f"
   tint: "#f4f6fa"
-  tint-dark: "#1a2340"
   scrollbar: "#7f8699"
-  scrollbar-dark: "#6e7a99"
   ink-print: "#000000"
   ink-2-print: "#222222"
   muted-print: "#444444"
@@ -155,7 +143,7 @@ The page is kept like a record. A narrow label column names each fact (a date, a
 
 It is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional résumé profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.
 
-Light is the default. When the system is dark, the page takes the navy of the portrait's backdrop and every role keeps its job with a lighter value. There is no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.
+The page is light only, whatever the system setting, and has no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.
 
 **Key Characteristics:**
 - One family, Schibsted Grotesk, at 400, 600 and 700, self-hosted with a metric-matched fallback.
@@ -163,40 +151,38 @@ Light is the default. When the system is dark, the page takes the navy of the po
 - Label-column rows and 1px rules, with no cards, shadows, pills or gradients.
 - Underlined links, one solid button, one outline button and a 3px focus ring.
 - Case studies open in place with one eased height reveal.
-- The system picks light or dark, and print gives a CV.
+- Light only, and print gives a CV.
 
 ## Colors
 
-The palette is one navy hue. The ink, the link blue and every grey sit between hue 264 and 271 in OKLCH, so the page reads as navy on white, or pale ink on navy when the system is dark.
+The palette is one navy hue. The ink, the link blue and every grey sit between hue 264 and 271 in OKLCH, so the page reads as navy on white.
 
 ### Primary
-- **Portrait Navy** (#141c31, `ink`): Headings and body text in light mode, and the fill of the solid button. It is the colour of the portrait's backdrop, and in dark mode it becomes the page itself (`bg-dark` holds the same value). 16.93:1 on white.
-- **Frost** (#eef1f7, `ink-dark`): The dark-mode ink and the dark-mode fill of the solid button. 14.97:1 on Portrait Navy.
-- **Dusk Navy** (#26314f, `button-hover`) and **Pale Steel** (#c9d3e8, `button-hover-dark`): The solid button under a pointer, in light and dark mode.
+- **Portrait Navy** (#141c31, `ink`): Headings and body text, and the fill of the solid button. It is the colour of the portrait's backdrop. 16.93:1 on white.
+- **Dusk Navy** (#26314f, `button-hover`): The solid button under a pointer.
 
 ### Secondary
 - **Cobalt** (#1f4cc4, `link`): Every link, the text buttons and their icons, the focus ring, the text caret and the tap highlight (Cobalt at 14%). 7.27:1 on white.
 - **Deep Cobalt** (#153a9c, `link-hover`): Links and text buttons under a pointer, with the underline thickened to 2px.
-- **Periwinkle** (#9fbaff, `link-dark`) and **Pale Periwinkle** (#c6d6ff, `link-hover-dark`): The same two roles in dark mode, 8.82:1 and 11.66:1 on Portrait Navy.
-- **Ice Blue** (#d7e1ff, `selection`) and **Denim** (#2d4a8f, `selection-dark`): Selected text. The ink stays as the text colour.
+- **Ice Blue** (#d7e1ff, `selection`): Selected text. The ink stays as the text colour.
 
 ### Neutral
-- **Paper White** (#ffffff, `bg`): The light-mode page and the text on the solid button.
-- **Slate** (#384056, `ink-2`) and **Pale Slate** (#c9cfdc, `ink-2-dark`): Secondary text: the bio, intros, case-study summaries, organisation lines, field names, the Contents title and the case-study chevrons. 10.31:1 and 10.84:1.
-- **Navy Grey** (#596075, `muted`) and **Fog Grey** (#a2aabd, `muted-dark`): Labels and dates in the label column, the meta line under the role, notes, list markers and the footer. 6.26:1 and 7.27:1.
-- **Hairline** (#dde1ea, `rule`) and **Hairline Navy** (#2c3651, `rule-dark`): The 1px rules that open each section and separate list rows.
-- **Ring Grey** (#a9b0c0, `rule-strong`) and **Storm Grey** (#56617f, `rule-strong-dark`): The 1px ring around each case-study chevron, and the edge of the portrait in dark mode.
-- **Mist** (#f4f6fa, `tint`) and **Midnight** (#1a2340, `tint-dark`): The hover fill of the outline button and the chevron ring, and the portrait's placeholder while the photo loads.
-- **Pewter** (#7f8699, `scrollbar`) and **Dark Pewter** (#6e7a99, `scrollbar-dark`): The scrollbar thumb, on a track of the page colour.
+- **Paper White** (#ffffff, `bg`): The page and the text on the solid button.
+- **Slate** (#384056, `ink-2`): Secondary text: the bio, intros, case-study summaries, organisation lines, field names, the Contents title and the case-study chevrons. 10.31:1.
+- **Navy Grey** (#596075, `muted`): Labels and dates in the label column, the meta line under the role, notes, list markers and the footer. 6.26:1.
+- **Hairline** (#dde1ea, `rule`): The 1px rules that open each section and separate list rows.
+- **Ring Grey** (#a9b0c0, `rule-strong`): The 1px ring around each case-study chevron.
+- **Mist** (#f4f6fa, `tint`): The hover fill of the outline button and the chevron ring, and the portrait's placeholder while the photo loads.
+- **Pewter** (#7f8699, `scrollbar`): The scrollbar thumb, on a track of the page colour.
 
-The custom properties `--button`, `--button-ink` and `--focus` hold the same values as `ink`, `bg` and `link` in both themes and in print. Components use them, so the button and the focus ring can be retuned on their own. In print the palette turns to plain greys on white: Print Black (#000000, `ink-print`) for text and links, Print Grey (#222222, `ink-2-print`) and Print Label Grey (#444444, `muted-print`) for secondary text and labels, Print Rule (#bbbbbb, `rule-print`) for the rules, and Print Ring (#888888, `rule-strong-print`) for the portrait's edge when the page is printed from a dark-mode system.
+The custom properties `--button`, `--button-ink` and `--focus` hold the same values as `ink`, `bg` and `link`, on screen and in print. Components use them, so the button and the focus ring can be retuned on their own. In print the palette turns to plain greys on white: Print Black (#000000, `ink-print`) for text and links, Print Grey (#222222, `ink-2-print`) and Print Label Grey (#444444, `muted-print`) for secondary text and labels, Print Rule (#bbbbbb, `rule-print`) for the rules, and Print Ring (#888888, `rule-strong-print`) for the stronger rules.
 
 ### Named Rules
 **The One Blue Rule.** Cobalt marks only what can be acted on: links, text buttons, the focus ring and the caret. Headings, labels, rules and the case-study chevrons stay navy or grey.
 
 **The Navy Tint Rule.** Every grey carries the navy hue. A pure neutral grey appears only in print.
 
-**The System Theme Rule.** The page follows the operating system's light or dark setting and has no switch. Dark mode keeps every role and swaps each token for its `-dark` counterpart, and text stays above 4.5:1 on both grounds.
+**The Light Only Rule.** The page is light whatever the operating system's setting (`color-scheme: light`), and has no theme switch. Text stays above 4.5:1 on white.
 
 ## Typography
 
@@ -266,9 +252,9 @@ Icons are drawn line icons: a chevron, a copy icon and a download arrow, each wi
 ### Buttons
 Plain and few: one solid and one outline, both in the profile.
 - **Shape:** gently rounded corners (0.375rem), a 1px border, at least 3rem (48px) tall, padding 0.625rem 1.25rem, 17px semibold text on a 1.2 line height.
-- **Primary (solid):** Portrait Navy fill and border with white text (`--button`, `--button-ink`), or Frost with navy text in dark mode. An optional 18px leading icon sits 0.5rem from the label. Used once, for Download résumé.
+- **Primary (solid):** Portrait Navy fill and border with white text (`--button`, `--button-ink`). An optional 18px leading icon sits 0.5rem from the label. Used once, for Download résumé.
 - **Secondary (outline):** transparent, with a 1px ink border and ink text. Used once, for Email me.
-- **Hover / Focus:** on pointer devices the solid button's fill and border move to Dusk Navy (Pale Steel in dark mode) and the outline button fills with Mist, over 160ms ease-out. Keyboard focus shows the 3px Cobalt ring at a 3px offset.
+- **Hover / Focus:** on pointer devices the solid button's fill and border move to Dusk Navy and the outline button fills with Mist, over 160ms ease-out. Keyboard focus shows the 3px Cobalt ring at a 3px offset.
 
 ### Text buttons
 - **Style:** Cobalt semibold text with a 16px drawn icon, after the label (chevron) or before it (copy). No border or padding, at least 2.75rem (44px) tall.
@@ -299,7 +285,7 @@ The page's one authored interaction: each case study is a disclosure row that op
 - **Entries** (Experience, Education and certifications): the label column holds the dates (or a status, such as In progress) in Label Navy Grey with tabular figures. The content column holds a title (Title in Experience, Body strong elsewhere), an organisation line in Slate 0.125rem below it, and either bullets or a short line of text. Bullets are indented 1.125rem with Navy Grey markers, 0.5rem apart, up to 64ch. Entries are 2rem apart, without rules.
 
 ### Portrait
-- A round photo crop: 5rem on phones, 7.5rem from 46rem, with Mist behind it while it loads. In dark mode it gains a 1px Storm Grey edge, because the photo's backdrop is the page colour.
+- A round photo crop: 5rem on phones, 7.5rem from 46rem, with Mist behind it while it loads.
 
 ## Do's and Don'ts
 
@@ -307,7 +293,7 @@ The page's one authored interaction: each case study is a disclosure row that op
 - **Do** put new content in label-column rows: a 15px Navy Grey label on the left (tabular figures for dates), the content on the right, stacking below 46rem.
 - **Do** separate scannable lists with 1px `rule` lines and longer entries with 2rem of space.
 - **Do** underline every link (1px at a 0.2em offset, 2px under a pointer) and keep Cobalt for what can be acted on.
-- **Do** use the `-dark` counterpart of every token in dark mode, and check text against 4.5:1 on both grounds.
+- **Do** check every text colour against 4.5:1 on white.
 - **Do** keep the 3px Cobalt focus ring at a 3px offset on every control, buttons at least 3rem tall and text buttons at least 2.75rem.
 - **Do** keep motion to the case-study reveal (380ms on `cubic-bezier(0.16, 1, 0.3, 1)`), 160ms colour changes on hover and smooth in-page scrolling, and drop all of it under reduced motion.
 - **Do** draw icons as line SVG with a 1.5px rendered stroke in `currentColor`.
@@ -317,7 +303,7 @@ The page's one authored interaction: each case study is a disclosure row that op
 - **Don't** add cards, shadows, pills or gradients.
 - **Don't** bring back the developer-portfolio costume: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header, numbered eyebrows or any small label set above a heading.
 - **Don't** add a second typeface, italics, or uppercase letter-spaced labels.
-- **Don't** add a light/dark switch or choose a theme for the visitor; the system setting decides.
+- **Don't** add a dark theme or a theme switch; the page is light only.
 - **Don't** make the Contents list sticky or turn it into a header bar.
 - **Don't** colour headings, labels or rules blue.
 - **Don't** add a third button style or a second solid button; other actions are links or text buttons.

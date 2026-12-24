@@ -7,7 +7,7 @@
       "ink": {
         "role": "primary",
         "displayName": "Portrait Navy",
-        "description": "Headings and body text in light mode and the solid button's fill; the portrait's backdrop. 16.93:1 on white.",
+        "description": "Headings, body text and the solid button's fill; the portrait's backdrop. 16.93:1 on white.",
         "tonalRamp": [
           "#080b13",
           "#1e2432",
@@ -17,21 +17,6 @@
           "#9aa4bd",
           "#c2cade",
           "#e9eefb"
-        ]
-      },
-      "ink-dark": {
-        "role": "primary",
-        "displayName": "Frost",
-        "description": "Dark-mode ink and the dark-mode fill of the solid button. 14.97:1 on Portrait Navy.",
-        "tonalRamp": [
-          "#0a0b0d",
-          "#232427",
-          "#3e4044",
-          "#5b5e63",
-          "#7e8085",
-          "#a2a5aa",
-          "#c8cace",
-          "#edeef1"
         ]
       },
       "button-hover": {
@@ -49,21 +34,6 @@
           "#e8eefe"
         ]
       },
-      "button-hover-dark": {
-        "role": "primary",
-        "displayName": "Pale Steel",
-        "description": "The solid button under a pointer, dark mode.",
-        "tonalRamp": [
-          "#090b11",
-          "#1f242f",
-          "#39404f",
-          "#555e6f",
-          "#778093",
-          "#9ca5b7",
-          "#c4cbd9",
-          "#eaeff7"
-        ]
-      },
       "link": {
         "role": "secondary",
         "displayName": "Cobalt",
@@ -77,21 +47,6 @@
           "#76a2ff",
           "#b1cbfe",
           "#e7efff"
-        ]
-      },
-      "link-dark": {
-        "role": "secondary",
-        "displayName": "Periwinkle",
-        "description": "Links, text buttons and the focus ring in dark mode. 8.82:1 on Portrait Navy.",
-        "tonalRamp": [
-          "#050a1d",
-          "#152146",
-          "#2b3c6f",
-          "#455a97",
-          "#657ebe",
-          "#8ba3df",
-          "#b6cafa",
-          "#e7eeff"
         ]
       },
       "link-hover": {
@@ -109,21 +64,6 @@
           "#e7efff"
         ]
       },
-      "link-hover-dark": {
-        "role": "secondary",
-        "displayName": "Pale Periwinkle",
-        "description": "Link and text-button hover in dark mode. 11.66:1 on Portrait Navy.",
-        "tonalRamp": [
-          "#070b15",
-          "#1c2338",
-          "#343f5c",
-          "#505c7f",
-          "#717fa4",
-          "#96a4c7",
-          "#bfcae6",
-          "#e8eeff"
-        ]
-      },
       "selection": {
         "role": "secondary",
         "displayName": "Ice Blue",
@@ -137,21 +77,6 @@
           "#9ca4bd",
           "#c3cade",
           "#eaeefb"
-        ]
-      },
-      "selection-dark": {
-        "role": "secondary",
-        "displayName": "Denim",
-        "description": "Selected text in dark mode; Frost stays the text colour (7.46:1).",
-        "tonalRamp": [
-          "#03091f",
-          "#0f214b",
-          "#233c77",
-          "#3c5a9f",
-          "#5d7ec7",
-          "#83a3e8",
-          "#b2cbfe",
-          "#e7efff"
         ]
       },
       "bg": {
@@ -169,21 +94,6 @@
           "#eeeef0"
         ]
       },
-      "bg-dark": {
-        "role": "neutral",
-        "displayName": "Portrait Navy",
-        "description": "The dark-mode page: the portrait's navy backdrop, the same value as `ink`.",
-        "tonalRamp": [
-          "#080b13",
-          "#1e2432",
-          "#373f54",
-          "#535d76",
-          "#75809a",
-          "#9aa4bd",
-          "#c2cade",
-          "#e9eefb"
-        ]
-      },
       "ink-2": {
         "role": "neutral",
         "displayName": "Slate",
@@ -197,21 +107,6 @@
           "#9ba4bb",
           "#c3cadd",
           "#eaeefa"
-        ]
-      },
-      "ink-2-dark": {
-        "role": "neutral",
-        "displayName": "Pale Slate",
-        "description": "Secondary text in dark mode. 10.84:1.",
-        "tonalRamp": [
-          "#0a0b0f",
-          "#21242b",
-          "#3b4049",
-          "#595e69",
-          "#7b808c",
-          "#9fa5b0",
-          "#c6cad3",
-          "#eceef4"
         ]
       },
       "muted": {
@@ -229,21 +124,6 @@
           "#ebeef8"
         ]
       },
-      "muted-dark": {
-        "role": "neutral",
-        "displayName": "Fog Grey",
-        "description": "Labels and notes in dark mode. 7.27:1.",
-        "tonalRamp": [
-          "#090b10",
-          "#20242e",
-          "#3a404e",
-          "#565d6e",
-          "#798092",
-          "#9da4b5",
-          "#c5cad8",
-          "#ebeef7"
-        ]
-      },
       "rule": {
         "role": "neutral",
         "displayName": "Hairline",
@@ -257,21 +137,6 @@
           "#a1a5ac",
           "#c8cad1",
           "#edeef2"
-        ]
-      },
-      "rule-dark": {
-        "role": "neutral",
-        "displayName": "Hairline Navy",
-        "description": "The 1px rules in dark mode.",
-        "tonalRamp": [
-          "#080b14",
-          "#1d2335",
-          "#363f57",
-          "#525d7a",
-          "#74809e",
-          "#99a4c1",
-          "#c1cae2",
-          "#e9eefd"
         ]
       },
       "rule-strong": {
@@ -289,21 +154,6 @@
           "#ebeef5"
         ]
       },
-      "rule-strong-dark": {
-        "role": "neutral",
-        "displayName": "Storm Grey",
-        "description": "The chevron ring and the portrait's edge in dark mode.",
-        "tonalRamp": [
-          "#080b14",
-          "#1d2335",
-          "#363f57",
-          "#525d7a",
-          "#747f9f",
-          "#99a4c1",
-          "#c1cae2",
-          "#e9eefd"
-        ]
-      },
       "tint": {
         "role": "neutral",
         "displayName": "Mist",
@@ -319,21 +169,6 @@
           "#eeeef0"
         ]
       },
-      "tint-dark": {
-        "role": "neutral",
-        "displayName": "Midnight",
-        "description": "Hover fill and portrait placeholder in dark mode.",
-        "tonalRamp": [
-          "#070b15",
-          "#1c2337",
-          "#353f5a",
-          "#515c7d",
-          "#737fa2",
-          "#98a4c5",
-          "#c0cae4",
-          "#e8eefe"
-        ]
-      },
       "scrollbar": {
         "role": "neutral",
         "displayName": "Pewter",
@@ -347,21 +182,6 @@
           "#9ea4b6",
           "#c5cad8",
           "#ebeef7"
-        ]
-      },
-      "scrollbar-dark": {
-        "role": "neutral",
-        "displayName": "Dark Pewter",
-        "description": "The scrollbar thumb in dark mode. 3.96:1.",
-        "tonalRamp": [
-          "#080b14",
-          "#1d2335",
-          "#363f57",
-          "#525d7a",
-          "#74809f",
-          "#99a4c1",
-          "#c1cae2",
-          "#e9eefd"
         ]
       },
       "ink-print": {
@@ -427,7 +247,7 @@
       "rule-strong-print": {
         "role": "neutral",
         "displayName": "Print Ring",
-        "description": "The portrait's edge on paper, when the page is printed from a dark-mode system.",
+        "description": "The stronger rules on paper.",
         "tonalRamp": [
           "#0b0b0b",
           "#242424",
@@ -580,14 +400,14 @@
   ],
   "narrative": {
     "northStar": "The Labelled Record",
-    "overview": "The page is kept like a record. A narrow label column names each fact (a date, a skill area, a contact method, a group of case studies) and the content column beside it states the fact. Thin rules separate the rows. There are no cards or shadows, and the only saturated colour is the link blue.\n\nIt is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional résumé profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.\n\nLight is the default. When the system is dark, the page takes the navy of the portrait's backdrop and every role keeps its job with a lighter value. There is no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.",
+    "overview": "The page is kept like a record. A narrow label column names each fact (a date, a skill area, a contact method, a group of case studies) and the content column beside it states the fact. Thin rules separate the rows. There are no cards or shadows, and the only saturated colour is the link blue.\n\nIt is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional résumé profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.\n\nThe page is light only, whatever the system setting, and has no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.",
     "keyCharacteristics": [
       "One family, Schibsted Grotesk, at 400, 600 and 700, self-hosted with a metric-matched fallback.",
       "Navy ink (#141c31) taken from the portrait's backdrop, one link blue in the same hue, and greys tinted navy.",
       "Label-column rows and 1px rules, with no cards, shadows, pills or gradients.",
       "Underlined links, one solid button, one outline button and a 3px focus ring.",
       "Case studies open in place with one eased height reveal.",
-      "The system picks light or dark, and print gives a CV."
+      "Light only, and print gives a CV."
     ],
     "rules": [
       {
@@ -601,8 +421,8 @@
         "section": "colors"
       },
       {
-        "name": "The System Theme Rule",
-        "body": "The page follows the operating system's light or dark setting and has no switch. Dark mode keeps every role and swaps each token for its `-dark` counterpart, and text stays above 4.5:1 on both grounds.",
+        "name": "The Light Only Rule",
+        "body": "The page is light whatever the operating system's setting (`color-scheme: light`), and has no theme switch. Text stays above 4.5:1 on white.",
         "section": "colors"
       },
       {
@@ -640,7 +460,7 @@
       "**Do** put new content in label-column rows: a 15px Navy Grey label on the left (tabular figures for dates), the content on the right, stacking below 46rem.",
       "**Do** separate scannable lists with 1px `rule` lines and longer entries with 2rem of space.",
       "**Do** underline every link (1px at a 0.2em offset, 2px under a pointer) and keep Cobalt for what can be acted on.",
-      "**Do** use the `-dark` counterpart of every token in dark mode, and check text against 4.5:1 on both grounds.",
+      "**Do** check every text colour against 4.5:1 on white.",
       "**Do** keep the 3px Cobalt focus ring at a 3px offset on every control, buttons at least 3rem tall and text buttons at least 2.75rem.",
       "**Do** keep motion to the case-study reveal (380ms on `cubic-bezier(0.16, 1, 0.3, 1)`), 160ms colour changes on hover and smooth in-page scrolling, and drop all of it under reduced motion.",
       "**Do** draw icons as line SVG with a 1.5px rendered stroke in `currentColor`.",
@@ -650,7 +470,7 @@
       "**Don't** add cards, shadows, pills or gradients.",
       "**Don't** bring back the developer-portfolio costume: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header, numbered eyebrows or any small label set above a heading.",
       "**Don't** add a second typeface, italics, or uppercase letter-spaced labels.",
-      "**Don't** add a light/dark switch or choose a theme for the visitor; the system setting decides.",
+      "**Don't** add a dark theme or a theme switch; the page is light only.",
       "**Don't** make the Contents list sticky or turn it into a header bar.",
       "**Don't** colour headings, labels or rules blue.",
       "**Don't** add a third button style or a second solid button; other actions are links or text buttons.",

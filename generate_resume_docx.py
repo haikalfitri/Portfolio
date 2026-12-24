@@ -155,7 +155,8 @@ def build(doc):
 
     add_role(doc, "Engineer, Digital Infrastructure Support", "Cypark Sdn Bhd  ·  2025 – Present")
     for item in [
-        "Manage the Proxmox virtualisation environment and backup systems to keep the platform reliable.",
+        "Provide IT support from laptop faults and software issues to the Proxmox servers and backups; manage IT vendors.",
+        "Manage the weighbridge system at the Ladang Tanah Merah waste-to-energy plant to avoid operational downtime.",
         "Maintain HPE and Aruba switching, VLAN segmentation and network documentation across HQ and remote "
         "sites, and configure Palo Alto (PAN-OS) firewall rules.",
         "Led the company-wide Splashtop remote access deployment, enrolling around 70 endpoints.",
@@ -168,8 +169,7 @@ def build(doc):
         "and ISO 27001:2022.",
         "Led incident response and staff awareness for a social-engineering malware attempt and a "
         "browser-notification scareware incident.",
-        "Built a PowerShell automation suite for onboarding, server cleanup and disk monitoring.",
-        "Automate IT workflows with Power Automate and Microsoft Graph.",
+        "Built a PowerShell suite for onboarding, cleanup and disk monitoring; automate workflows with Power Automate.",
         "Building a Cloudflare web platform that takes about 20 paper and PDF forms, the asset inventory and a "
         "ticket system online for about 100 users, with Microsoft 365 sign-in, Graph data retrieval and email approvals.",
         "Built AI skills (Claude) that draft incident reports, security alerts, downtime notices and meeting minutes "

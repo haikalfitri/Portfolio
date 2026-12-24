@@ -24,7 +24,7 @@
 /* ---------- Tokens ---------- */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   interpolate-size: allow-keywords;
 
   --bg: #ffffff;
@@ -63,25 +63,6 @@
   --copy: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'%3E%3Crect x='5.25' y='5.25' width='8' height='8.5' rx='1.25'/%3E%3Cpath d='M10.75 5.25V3.5a1.25 1.25 0 0 0-1.25-1.25H4A1.25 1.25 0 0 0 2.75 3.5V10A1.25 1.25 0 0 0 4 11.25h1.25'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141c31;
-    --ink: #eef1f7;
-    --ink-2: #c9cfdc;
-    --muted: #a2aabd;
-    --rule: #2c3651;
-    --rule-strong: #56617f;
-    --tint: #1a2340;
-    --link: #9fbaff;
-    --link-hover: #c6d6ff;
-    --button: #eef1f7;
-    --button-ink: #141c31;
-    --button-hover: #c9d3e8;
-    --selection: #2d4a8f;
-    --focus: #9fbaff;
-    --scrollbar: #6e7a99;
-  }
-}
 
 @media (min-width: 64rem) {
   :root {
@@ -270,12 +251,6 @@ a {
   }
 }
 
-/* The photo's backdrop is the dark page colour, so give the circle an edge. */
-@media (prefers-color-scheme: dark) {
-  .portrait {
-    border: 1px solid var(--rule-strong);
-  }
-}
 
 .profile h1 {
   font-size: var(--step-4);
@@ -1091,10 +1066,17 @@ a {
   }
 
   .case,
-  .entry,
+  .bullets li,
   .fields > div,
   .earlier-list li {
     break-inside: avoid;
+  }
+
+  /* A long job may run onto the next page between bullets, but its title,
+     organisation and first bullet stay together. */
+  .entry h3,
+  .entry .org {
+    break-after: avoid;
   }
 
   .site-footer {
