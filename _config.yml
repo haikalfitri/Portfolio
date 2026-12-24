@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. These are notes for whoever edits the
+# site, not pages for visitors, so keep them off the published site.
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
