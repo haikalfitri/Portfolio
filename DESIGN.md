@@ -1,6 +1,6 @@
 ---
 name: Haikal Fitri Portfolio
-description: A one-page résumé profile in navy ink and one link blue, set in labelled rows with 1px rules.
+description: A one-page resume profile in navy ink and one link blue, set in labelled rows with 1px rules.
 colors:
   ink: "#141c31"
   button-hover: "#26314f"
@@ -141,7 +141,7 @@ components:
 
 The page is kept like a record. A narrow label column names each fact (a date, a skill area, a contact method, a group of case studies) and the content column beside it states the fact. Thin rules separate the rows. There are no cards or shadows, and the only saturated colour is the link blue.
 
-It is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional résumé profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.
+It is a reading page at a calm density: one centred column of at most 60rem, 17px text on a 1.6 line height, and generous space above each section heading. One family, Schibsted Grotesk, sets everything at three weights. The structure is the conventional resume profile (name, role, short bio, then work, experience, skills, education and contact as calm lists), chosen on purpose and played straight. The care goes into reading order, contrast, spacing and the surfaces the browser draws: selection, caret, scrollbar, focus ring and underline offset.
 
 The page is light only, whatever the system setting, and has no theme switch. On paper the page prints as a CV followed by every case study, open. It rejects the developer-portfolio costume the old site wore: terminal prompts, monospace labels, stat tiles, pill clouds, a glass header and numbered eyebrows.
 
@@ -252,7 +252,7 @@ Icons are drawn line icons: a chevron, a copy icon and a download arrow, each wi
 ### Buttons
 Plain and few: one solid and one outline, both in the profile.
 - **Shape:** gently rounded corners (0.375rem), a 1px border, at least 3rem (48px) tall, padding 0.625rem 1.25rem, 17px semibold text on a 1.2 line height.
-- **Primary (solid):** Portrait Navy fill and border with white text (`--button`, `--button-ink`). An optional 18px leading icon sits 0.5rem from the label. Used once, for Download résumé.
+- **Primary (solid):** Portrait Navy fill and border with white text (`--button`, `--button-ink`). An optional 18px leading icon sits 0.5rem from the label. Used once, for Download resume.
 - **Secondary (outline):** transparent, with a 1px ink border and ink text. Used once, for Email me.
 - **Hover / Focus:** on pointer devices the solid button's fill and border move to Dusk Navy and the outline button fills with Mist, over 160ms ease-out. Keyboard focus shows the 3px Cobalt ring at a 3px offset.
 
@@ -265,7 +265,7 @@ Plain and few: one solid and one outline, both in the profile.
 ### Links
 - **Style:** Cobalt with a 1px underline at a 0.2em offset, everywhere: in running text, in link rows and in lists.
 - **Hover:** Deep Cobalt and a 2px underline, with no transition.
-- **Link rows:** the profile's secondary contacts (the Word résumé, LinkedIn, GitHub, WhatsApp and the phone number) are plain links in a wrapping row, 1.5rem apart, with 0.5rem of padding above and below for a target about 43px tall.
+- **Link rows:** the profile's secondary contacts (the Word resume, LinkedIn, GitHub, WhatsApp and the phone number) are plain links in a wrapping row, 1.5rem apart, with 0.5rem of padding above and below for a target about 43px tall.
 
 ### Navigation
 - **Contents:** a static list of the five sections under a 15px semibold "Contents" title in Slate. From 46rem it sits in the label column under the portrait as a vertical list of 15px links, 0.25rem of padding each; on phones it follows the bio and wraps inline, 1.5rem apart. It is never sticky, and there is no header bar.
