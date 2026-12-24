@@ -241,6 +241,18 @@ def build(doc):
     add_bullet(
         doc,
         [
+            ("Withhh", {"size": 10, "bold": True}),
+            (
+                " — private app my partner and I share, with a planner for our wedding (budget, payments, vendors, "
+                "tasks); Supabase row-level security locked to our two accounts, a Content-Security-Policy on "
+                "Cloudflare Pages, and scheduled Web Push reminders.",
+                {"size": 10},
+            ),
+        ],
+    )
+    add_bullet(
+        doc,
+        [
             ("PC Health and Crash Analyzer", {"size": 10, "bold": True}),
             (
                 " — Python/tkinter desktop tool packaged with PyInstaller for USB deployment; reads hardware specs "
